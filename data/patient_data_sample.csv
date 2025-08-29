@@ -1,0 +1,1001 @@
+patient_id,age,gender,num_prior_admissions,avg_length_of_stay,num_comorbidities,primary_dx,secondary_dx,discharge_disposition,payer_type,med_count,lab_abnormal_flag,has_primary_care_followup,readmitted_30d
+6253,95.0,Male,2,1.1198825339468086,1,Diabetes Complications,Coronary Artery Disease,Home,Private Insurance,4,0,0,0
+4685,49.44400889645006,Female,1,7.0282135377773916,3,Fracture,Diabetes,Home,Medicaid,5,1,1,1
+1732,59.760248058227035,Male,2,2.1112076832934163,4,COPD Exacerbation,Chronic Kidney Disease,Home,Private Insurance,4,1,0,1
+4743,65.02428547035412,Male,3,7.379460770716513,2,Sepsis,Diabetes,Home,Medicare,7,1,1,1
+4522,81.11499507155365,Male,0,5.1683952456193,2,COPD Exacerbation,Hypertension,Rehabilitation,Medicare,4,0,1,1
+6341,51.11165144163275,Male,2,1.9164702803966058,2,Heart Failure,None,Home,Private Insurance,4,1,0,1
+577,68.53421837162848,Female,0,6.839973260473378,1,Diabetes Complications,Coronary Artery Disease,Home,Medicare,5,1,1,1
+5203,67.24184134494965,Male,1,1.0,0,Sepsis,Hypertension,Home,Medicare,5,1,1,1
+6364,75.24818606001604,Female,3,12.31610808504022,7,Diabetes Complications,Coronary Artery Disease,Home,Private Insurance,6,1,1,1
+440,64.16678451655072,Female,1,1.3864851893065933,2,Kidney Disease,None,Skilled Nursing Facility,Medicaid,4,1,1,1
+2751,91.33213547473235,Female,2,10.294951952692948,3,Heart Failure,None,Home,Private Insurance,8,1,0,1
+7488,71.91617048444652,Male,0,4.307977637723649,0,Diabetes Complications,Diabetes,Home,Medicare,6,1,0,0
+5273,47.004121023646796,Female,1,11.45274526858622,1,Gastrointestinal Bleeding,None,Home,Medicare,5,1,1,1
+5654,81.92359674903255,Female,1,7.219440976002519,2,COPD Exacerbation,Diabetes,Home,Medicare,4,1,0,1
+4000,70.40971837153693,Female,1,1.9602904607066884,2,Kidney Disease,Asthma,Home,Private Insurance,7,0,0,0
+6034,51.63876704671605,Female,3,11.851644158443943,2,Stroke,Hypertension,Home,Medicaid,3,1,0,1
+583,74.49172799159427,Female,2,3.84235760335135,1,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Medicaid,6,1,0,0
+9931,54.41693079082309,Female,1,3.919279329947394,3,COPD Exacerbation,Osteoarthritis,Home,Medicare,5,1,0,1
+7052,70.98488236252544,Male,1,24.707021411615116,0,Heart Failure,Diabetes,Home,Private Insurance,7,0,1,1
+8159,71.53921444573209,Female,3,1.0,2,Sepsis,Diabetes,Long-term Care,Private Insurance,7,1,0,1
+9897,58.348558726474465,Female,2,18.560510366990787,5,Gastrointestinal Bleeding,None,Hospice,Private Insurance,8,1,1,1
+2250,78.82475167886689,Male,0,8.438051869442118,1,Diabetes Complications,Osteoarthritis,Home,Private Insurance,1,0,0,1
+4641,77.20971290296612,Male,1,1.0,5,Diabetes Complications,Hypertension,Home,Medicare,6,1,0,1
+9486,84.42810609004466,Male,0,4.90730223607646,2,Stroke,Osteoarthritis,Skilled Nursing Facility,Medicare,10,0,1,1
+4948,44.980840896346514,Male,3,19.108578036643177,3,Cardiac Arrhythmia,Atrial Fibrillation,Home,Medicaid,8,1,1,0
+9921,49.55583543365899,Male,0,17.59746256490096,3,Stroke,Coronary Artery Disease,Home,Private Insurance,9,1,1,1
+1964,74.67823378925085,Female,2,8.320378480373538,1,Kidney Disease,Hypertension,Skilled Nursing Facility,Private Insurance,4,1,0,1
+8244,85.07888207443409,Female,0,2.327748397220558,2,Cardiac Arrhythmia,Atrial Fibrillation,Home,Medicare,7,1,0,1
+6591,61.76319310507671,Male,2,1.682328531447547,2,Pneumonia,Atrial Fibrillation,Skilled Nursing Facility,Medicaid,4,0,0,1
+8848,66.82191596299319,Female,2,8.245137999762797,0,Diabetes Complications,Depression,Home,Medicare,6,1,1,1
+322,73.92735538155371,Male,4,17.461391114714026,1,Cardiac Arrhythmia,None,Skilled Nursing Facility,Private Insurance,4,0,1,1
+2679,66.43016299161962,Male,1,16.2356948790267,1,Pneumonia,Atrial Fibrillation,Home,Medicare,4,1,0,1
+4626,83.92278878803273,Female,1,4.321242617769085,2,Sepsis,Diabetes,Home,Private Insurance,9,1,1,1
+4950,71.51753969136959,Female,0,9.456619367047564,1,Sepsis,Diabetes,Home,Medicare,7,0,1,0
+8329,65.84765972698335,Female,1,1.1007602782639636,1,Fracture,Hypertension,Long-term Care,Private Insurance,6,1,0,0
+3338,62.765460353490546,Male,1,1.47618356421807,0,Pneumonia,Asthma,Rehabilitation,Self-pay,4,1,0,0
+5590,88.1048596972983,Male,2,2.6882052458672625,3,Fracture,Diabetes,Rehabilitation,Private Insurance,7,1,1,1
+252,78.76792920582164,Female,0,7.921043212608573,0,Pneumonia,Hypertension,Home,Medicare,5,1,1,1
+3974,66.30046549121595,Male,1,6.760005313124696,2,Stroke,Diabetes,Rehabilitation,Medicaid,7,1,1,1
+6631,41.47783529869924,Male,1,1.080386707807446,3,Diabetes Complications,Chronic Kidney Disease,Hospice,Medicaid,6,1,1,0
+5548,72.03467117222702,Male,3,1.6547598009157374,1,Heart Failure,Hypertension,Home,Medicare,8,1,1,1
+36,46.68734525043467,Female,6,2.938454492330264,5,Gastrointestinal Bleeding,Anemia,Home,Private Insurance,8,1,1,1
+8363,45.145256437367316,Male,1,1.0,3,Stroke,Depression,Home,Private Insurance,8,1,1,1
+1514,37.0019507439041,Male,1,2.7493544845718354,3,Diabetes Complications,Coronary Artery Disease,Home,Medicare,5,1,1,1
+9318,50.04102563047377,Female,1,2.3597551383147266,1,Kidney Disease,Anemia,Hospice,Medicare,6,0,1,1
+40,67.95291853803685,Female,2,1.0,2,Kidney Disease,Osteoarthritis,Home,Medicaid,8,1,1,1
+4820,60.807388050552,Female,1,2.8463252657708633,3,COPD Exacerbation,Hypertension,Skilled Nursing Facility,Private Insurance,4,0,1,0
+3466,44.94911841686104,Male,1,3.9953608775334626,2,Kidney Disease,Hypertension,Home,Medicaid,7,0,1,0
+1761,89.59946794057089,Female,1,1.239788476847425,2,Heart Failure,Hypertension,Home,Medicaid,8,1,0,1
+2305,94.93501234675946,Male,0,1.0,6,Sepsis,Chronic Kidney Disease,Home,Private Insurance,10,0,0,1
+3724,38.2043680196797,Male,1,1.4203285287307852,0,Heart Failure,Diabetes,Skilled Nursing Facility,Medicare,7,1,0,0
+8285,49.93880550567459,Female,4,8.60395295220902,1,Stroke,Atrial Fibrillation,Home,Medicaid,4,0,1,1
+4994,73.50157589276269,Male,1,3.1674526535885157,2,Gastrointestinal Bleeding,Diabetes,Home,Medicaid,7,1,1,1
+8128,50.80263806017358,Female,1,1.0,0,COPD Exacerbation,Hypertension,Skilled Nursing Facility,Private Insurance,4,1,1,1
+3033,71.80263068831701,Male,2,3.154814182945947,2,COPD Exacerbation,Hypertension,Home,Private Insurance,6,0,0,1
+7939,87.43187367864435,Male,1,1.0,3,Fracture,Diabetes,Rehabilitation,Medicare,5,1,1,1
+3040,61.9008308045593,Male,4,5.321127880862337,2,Heart Failure,Atrial Fibrillation,Home,Medicaid,7,0,0,1
+9656,84.57444033185628,Female,1,2.211264479830068,0,Cardiac Arrhythmia,Osteoarthritis,Home,Medicare,6,0,1,1
+2546,71.49439738041045,Male,2,5.518728299288666,2,Kidney Disease,Chronic Kidney Disease,Rehabilitation,Medicare,3,0,1,1
+2593,64.35764928032637,Female,1,1.0,0,Fracture,Hypertension,Long-term Care,Self-pay,10,0,0,1
+1189,73.25078148536828,Male,0,4.526385586232561,1,COPD Exacerbation,Diabetes,Home,Medicare,1,1,0,1
+7967,80.4537454095435,Male,5,10.62676673316734,1,COPD Exacerbation,Depression,Home,Private Insurance,7,1,1,0
+6078,51.56858058612438,Female,1,1.0,3,Pneumonia,Diabetes,Home,Private Insurance,9,1,1,0
+108,67.61866719247759,Male,1,4.981098917285626,1,Heart Failure,Hypertension,Skilled Nursing Facility,Medicare,1,1,1,1
+1316,45.32245651474761,Male,2,3.8150161326214747,2,Sepsis,Coronary Artery Disease,Home,Medicare,1,1,1,1
+8188,74.48324471047775,Male,1,2.616736272318829,2,COPD Exacerbation,Anemia,Home,Medicare,8,0,1,1
+2754,62.73743432649957,Female,1,5.696741548140598,2,Heart Failure,Chronic Kidney Disease,Home,Private Insurance,3,1,0,1
+9754,70.04874568188552,Female,1,15.87427809013671,0,Fracture,Diabetes,Home,Medicare,12,1,1,1
+6232,59.54640057627456,Male,0,1.8830710170154494,2,Sepsis,Diabetes,Home,Private Insurance,8,1,0,1
+2877,50.95240437815606,Female,1,1.7827048664242382,1,Heart Failure,None,Home,Private Insurance,6,1,1,1
+5324,68.15454560332994,Female,2,2.1709918055847135,4,Sepsis,Diabetes,Skilled Nursing Facility,Private Insurance,7,1,1,1
+800,65.44634209243615,Female,1,3.6771113086123637,2,Sepsis,Atrial Fibrillation,Home,Medicare,6,1,0,1
+3571,60.53776698689225,Male,0,1.4750525388762772,3,Heart Failure,Atrial Fibrillation,Transfer to Another Hospital,Medicaid,5,1,0,1
+2895,72.62402959511884,Female,0,1.0,1,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Medicaid,4,1,1,0
+2928,68.22069774755789,Male,2,3.1001813847591664,4,Pneumonia,Chronic Kidney Disease,Home,Self-pay,8,1,0,1
+8179,76.35548097580966,Female,0,4.9877454135542,4,Sepsis,Diabetes,Skilled Nursing Facility,Medicare,1,0,1,0
+972,54.78422513787679,Female,2,3.6138544346808743,1,Heart Failure,Diabetes,Home,Medicare,9,1,0,1
+6688,51.11911613535566,Female,1,4.935743281140529,1,Cardiac Arrhythmia,Hypertension,Home,Private Insurance,4,1,1,1
+8576,71.08736130010722,Male,0,1.0,4,Diabetes Complications,Diabetes,Home,Medicaid,9,0,0,1
+2021,65.89898945399493,Female,2,10.951867319579202,0,Diabetes Complications,Diabetes,Home,Private Insurance,7,1,0,1
+9055,38.83200667090919,Male,3,1.0,2,Stroke,Chronic Kidney Disease,Home,Private Insurance,4,1,1,1
+953,46.22690863714334,Female,4,7.180640261287255,4,Heart Failure,Osteoarthritis,Rehabilitation,Medicare,4,1,1,1
+5360,60.877320489953114,Female,0,6.184829833937998,1,Stroke,Anemia,Hospice,Medicare,9,1,1,1
+3858,73.87023862637601,Female,1,14.010358274839266,2,Sepsis,None,Long-term Care,Medicare,6,0,0,1
+5862,83.42045314412202,Female,2,6.031245111620045,3,Cardiac Arrhythmia,Hypertension,Home,Private Insurance,5,1,0,0
+3146,72.05066281052304,Female,3,2.8329141075073094,4,Sepsis,Coronary Artery Disease,Skilled Nursing Facility,Medicare,3,1,1,1
+3306,80.920564473097,Female,1,5.366326217105946,4,COPD Exacerbation,Diabetes,Home,Medicare,9,1,0,1
+3007,72.29054434126455,Female,1,1.4842857223477133,2,Kidney Disease,Diabetes,Skilled Nursing Facility,Private Insurance,5,1,0,1
+9002,81.10119053615668,Male,0,4.532427174291841,2,Stroke,Chronic Kidney Disease,Home,Medicare,6,1,0,1
+7771,78.3701585240787,Male,2,4.699553794810809,1,Sepsis,Depression,Home,Medicare,10,0,1,0
+7439,42.292542481327196,Female,2,3.4245230275405083,2,Pneumonia,Diabetes,Home,Medicaid,3,1,0,1
+7943,43.34111679389365,Male,1,2.5447110570085463,0,Pneumonia,Chronic Kidney Disease,Skilled Nursing Facility,Medicaid,3,1,1,0
+9239,52.42457179998789,Male,4,4.446337231593499,1,Diabetes Complications,Diabetes,Home,Medicare,9,1,1,0
+1057,64.61668893512832,Female,0,13.128392669845661,2,Stroke,Coronary Artery Disease,Rehabilitation,Private Insurance,5,0,1,1
+3155,49.421842687340416,Female,2,5.879746535195494,3,Heart Failure,Chronic Kidney Disease,Hospice,Medicare,6,0,1,1
+3788,51.72126970813666,Female,0,1.858488988472623,2,Kidney Disease,Hypertension,Skilled Nursing Facility,Private Insurance,4,0,1,0
+9190,89.15439470724307,Female,2,5.329203563693224,2,Cardiac Arrhythmia,Chronic Kidney Disease,Hospice,Medicare,7,1,0,1
+7826,82.48392342716193,Female,2,2.744944635477511,3,Pneumonia,None,Home,Medicare,1,1,1,1
+7540,60.335937254733594,Female,1,6.662232968359644,2,COPD Exacerbation,Diabetes,Home,Medicare,8,1,1,1
+7232,90.3132208285519,Male,1,1.0,1,Diabetes Complications,Hypertension,Home,Medicare,7,1,0,1
+765,82.23909989428513,Male,1,4.954502028366249,0,Kidney Disease,Coronary Artery Disease,Home,Medicare,3,0,1,0
+5020,70.97220897683806,Female,3,4.991634948997429,1,Sepsis,Chronic Kidney Disease,Home,Medicaid,7,0,0,1
+4904,59.40097631088029,Female,1,1.980805834124656,1,Heart Failure,None,Rehabilitation,Medicare,9,0,1,1
+8094,57.65644029453993,Male,1,10.303615392238841,2,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Medicare,7,0,1,1
+6844,52.23673866441652,Male,3,10.804331721466118,3,Sepsis,Diabetes,Skilled Nursing Facility,Private Insurance,6,1,0,1
+2166,49.77358712258197,Male,1,1.0,6,Sepsis,Coronary Artery Disease,Home,Medicare,8,0,0,1
+1863,76.9023308082832,Female,0,3.325493072465898,1,Heart Failure,Anemia,Rehabilitation,Medicare,7,1,0,1
+7851,95.0,Female,1,1.2610656937271734,0,Sepsis,Anemia,Long-term Care,Medicaid,8,0,0,1
+9124,65.21162534379687,Male,1,1.0,2,Heart Failure,None,Skilled Nursing Facility,Private Insurance,4,1,1,1
+2341,75.48242630303803,Female,1,1.0,3,Heart Failure,Diabetes,Home,Medicare,2,1,1,1
+5528,65.19565061565429,Female,1,1.0,2,Fracture,Hypertension,Transfer to Another Hospital,Medicare,12,1,0,0
+6744,42.61306594991011,Male,1,1.494051065056656,1,COPD Exacerbation,Depression,Rehabilitation,Medicare,8,0,1,1
+4004,72.08945518765108,Male,2,1.0327678960066289,2,COPD Exacerbation,Depression,Long-term Care,Private Insurance,11,0,1,1
+1124,47.854926309042746,Male,2,1.0694228984369296,1,Fracture,Coronary Artery Disease,Skilled Nursing Facility,Medicare,7,0,1,1
+8710,51.88701094978775,Female,0,1.3698039919903071,2,COPD Exacerbation,Coronary Artery Disease,Home,Medicare,7,1,0,1
+4050,70.89960575007986,Male,2,8.118296917164837,3,Sepsis,Diabetes,Home,Medicaid,7,1,1,1
+7641,33.974364268534515,Female,1,3.971672653498577,0,Diabetes Complications,Atrial Fibrillation,Home,Private Insurance,7,1,1,1
+766,54.45235362311169,Female,1,2.6667601390256905,3,Sepsis,Atrial Fibrillation,Home,Medicare,5,1,0,1
+2345,32.69985620193133,Female,0,1.55843550516009,3,COPD Exacerbation,Chronic Kidney Disease,Home,Medicare,2,1,1,0
+4072,54.429073465836744,Female,0,1.5785563425941727,6,Sepsis,Diabetes,Rehabilitation,Medicare,7,1,1,0
+7217,56.12907905242929,Female,1,4.426644597478372,1,Kidney Disease,Hypertension,Home,Medicaid,4,1,0,1
+4217,92.84971154842933,Female,3,5.839482570201744,2,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Private Insurance,10,0,1,1
+7953,60.944429012963134,Female,1,13.595321444124213,1,Sepsis,Coronary Artery Disease,Home,Medicare,8,1,0,1
+5971,79.63570066503875,Female,2,9.991072972063732,0,Heart Failure,Osteoarthritis,Home,Medicaid,7,0,1,1
+3351,57.2090544226081,Female,2,6.310633541482737,0,Fracture,Atrial Fibrillation,Home,Private Insurance,3,1,1,0
+4696,62.0270648543042,Male,3,4.0799622920037235,4,Pneumonia,Hypertension,Home,Medicare,2,1,1,0
+3400,58.93403865224058,Male,4,3.594236590628344,3,Pneumonia,Asthma,Home,Medicaid,8,1,1,1
+4082,54.527004880834255,Male,1,1.4277163346546367,3,Kidney Disease,Diabetes,Home,Medicaid,2,1,1,1
+9150,71.2530959388506,Female,2,3.199808342317784,1,Stroke,Coronary Artery Disease,Home,Medicare,6,0,0,1
+1225,62.220685116834375,Male,2,2.665243978654628,1,Heart Failure,None,Rehabilitation,Medicaid,4,1,1,0
+6293,72.58336779822511,Female,0,1.0,2,Gastrointestinal Bleeding,Coronary Artery Disease,Home,Private Insurance,8,1,1,1
+3123,72.36811498117994,Female,1,3.7528019310951697,2,COPD Exacerbation,Atrial Fibrillation,Home,Private Insurance,6,0,0,1
+511,69.05685238669759,Male,1,1.0,1,COPD Exacerbation,Diabetes,Home,Private Insurance,3,1,0,1
+5795,60.72744593386698,Female,1,1.7463043732133499,4,Diabetes Complications,Osteoarthritis,Home,Private Insurance,12,1,0,1
+8182,69.45740035712332,Male,0,3.792410453884906,1,COPD Exacerbation,Depression,Home,Private Insurance,7,1,1,1
+9418,70.76313832474193,Female,0,3.3205811879083935,1,Heart Failure,Osteoarthritis,Home,Medicare,4,0,1,1
+97,69.44180415596864,Female,1,5.022812669278216,2,Gastrointestinal Bleeding,Asthma,Home,Medicare,5,1,1,0
+6682,69.0207564138463,Female,0,4.010579558858658,0,Cardiac Arrhythmia,Diabetes,Home,Private Insurance,5,1,1,1
+1513,54.247665190957925,Male,2,3.667604273643331,2,Heart Failure,Hypertension,Skilled Nursing Facility,Medicare,8,1,1,1
+8792,58.64148391501106,Female,1,12.107626479824027,0,Cardiac Arrhythmia,Hypertension,Home,Medicare,7,1,1,1
+120,76.27899549030161,Female,2,1.6953257139584972,3,Sepsis,Diabetes,Skilled Nursing Facility,Medicaid,11,1,0,1
+7792,53.09810405174793,Male,0,1.0,2,Stroke,Depression,Home,Medicare,6,1,1,1
+6518,67.16489707589055,Female,2,2.1200761832298682,2,Heart Failure,Chronic Kidney Disease,Home,Self-pay,6,0,1,1
+34,49.1343360656615,Male,1,1.0,3,Cardiac Arrhythmia,Atrial Fibrillation,Rehabilitation,Medicare,8,0,1,0
+7888,40.171629317158505,Female,2,1.0,3,Gastrointestinal Bleeding,Hypertension,Home,Self-pay,5,1,1,0
+6831,71.63475302246728,Male,1,7.836934703412838,1,Diabetes Complications,Hypertension,Skilled Nursing Facility,Private Insurance,5,1,1,1
+5422,47.14388396488265,Male,0,7.722490634463411,2,Pneumonia,Osteoarthritis,Home,Medicare,6,1,0,0
+1069,57.98448198032163,Female,0,4.034877213665303,4,Kidney Disease,Atrial Fibrillation,Home,Medicare,2,1,1,0
+1348,79.01479866858911,Male,2,1.0,1,Stroke,None,Home,Private Insurance,4,1,0,1
+4748,48.708105512278856,Female,0,2.299260861483778,4,COPD Exacerbation,Depression,Skilled Nursing Facility,Private Insurance,6,0,1,0
+6006,77.55731729497077,Female,1,4.3798106090442035,1,COPD Exacerbation,Atrial Fibrillation,Skilled Nursing Facility,Medicare,5,0,0,1
+6040,77.25959305607489,Female,5,3.3850781990311285,2,Stroke,Coronary Artery Disease,Home,Private Insurance,7,1,0,0
+3818,63.14406580587746,Female,0,5.517549085449112,2,Sepsis,Asthma,Home,Medicare,3,0,0,1
+8447,74.98001801763313,Male,3,4.932967801697203,4,Diabetes Complications,Diabetes,Home,Medicare,10,1,1,1
+5270,75.86204838971746,Male,2,4.9687439427866895,3,Heart Failure,Depression,Skilled Nursing Facility,Medicare,8,1,0,1
+6898,48.115175482991226,Female,2,3.1326530138807507,0,Pneumonia,Atrial Fibrillation,Home,Medicare,3,0,1,1
+5310,50.31888745535351,Male,0,1.2166809627216408,1,Pneumonia,Hypertension,Skilled Nursing Facility,Private Insurance,12,1,0,0
+32,92.78417276763406,Male,2,2.0884082695585517,1,Heart Failure,Diabetes,Skilled Nursing Facility,Medicare,7,0,0,1
+5675,45.21547252546234,Female,0,16.33714057718258,4,Cardiac Arrhythmia,Depression,Skilled Nursing Facility,Private Insurance,12,1,1,0
+4387,54.705812963673736,Female,1,8.192787809137066,3,COPD Exacerbation,None,Home,Private Insurance,7,1,0,1
+30,60.62459375310085,Female,0,1.0,0,Gastrointestinal Bleeding,None,Home,Medicare,7,1,0,1
+4203,50.21690598918605,Female,3,1.9555780223986403,4,Kidney Disease,Hypertension,Home,Medicaid,3,1,1,1
+7508,53.36590093096413,Male,0,4.3291647084757106,4,COPD Exacerbation,Depression,Rehabilitation,Medicare,4,1,0,1
+736,72.08896223619564,Male,1,1.7268518820735728,3,Cardiac Arrhythmia,None,Home,Medicaid,4,1,0,0
+2068,62.985812567205436,Male,6,1.7482176901306015,5,COPD Exacerbation,Asthma,Home,Self-pay,5,0,0,1
+107,93.29278851815795,Male,0,5.018788728776552,2,Kidney Disease,Hypertension,Home,Self-pay,4,1,1,1
+9645,61.74759424666785,Male,5,2.091393779356288,1,Diabetes Complications,None,Rehabilitation,Medicaid,9,1,0,1
+8895,48.15207423686934,Male,4,5.198446261444776,3,Pneumonia,Depression,Rehabilitation,Medicare,3,0,1,1
+8021,29.223294519604455,Female,0,3.6307434082975827,2,Kidney Disease,None,Home,Private Insurance,5,1,0,1
+2233,35.44844273432246,Male,2,4.4050016425143665,3,Pneumonia,Osteoarthritis,Home,Medicare,6,0,1,1
+994,54.770236280033025,Male,3,1.0,2,Heart Failure,Diabetes,Home,Self-pay,6,1,1,1
+9413,73.3804292438273,Female,0,17.200451009796836,1,COPD Exacerbation,None,Home,Private Insurance,11,1,0,1
+7059,94.29660797408862,Male,1,1.0,2,Heart Failure,Coronary Artery Disease,Skilled Nursing Facility,Private Insurance,7,1,1,0
+6790,75.31140132689757,Male,1,2.159605593013692,0,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Medicare,4,1,0,0
+361,72.79019771361759,Male,1,2.4573702270462623,2,Diabetes Complications,Chronic Kidney Disease,Home,Medicare,10,1,1,1
+305,64.68647609053778,Female,3,1.0,2,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Medicaid,5,0,0,1
+2628,75.46854908808541,Female,0,16.37449954039761,2,Pneumonia,Hypertension,Rehabilitation,Medicare,6,1,1,1
+8966,41.824153888903474,Male,1,4.501523763087369,5,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Medicare,5,1,1,1
+4514,50.966055518563614,Female,2,10.196285187091307,0,Diabetes Complications,Coronary Artery Disease,Home,Medicaid,1,1,0,0
+5911,72.58603148709199,Male,6,2.242534905851055,1,Cardiac Arrhythmia,Coronary Artery Disease,Home,Private Insurance,6,0,1,0
+8314,52.235373789776524,Female,1,1.4932655957671035,3,Heart Failure,Hypertension,Home,Medicare,9,1,1,1
+3101,54.39661148018977,Female,2,5.229855725221047,0,Cardiac Arrhythmia,Chronic Kidney Disease,Skilled Nursing Facility,Private Insurance,7,1,0,1
+5704,55.94211603144568,Female,2,1.2743154566185129,2,Cardiac Arrhythmia,Diabetes,Skilled Nursing Facility,Medicare,13,1,1,1
+3899,71.44011234202601,Female,2,6.1670767865766205,3,Stroke,Anemia,Skilled Nursing Facility,Medicaid,6,1,1,0
+5441,55.97083337097234,Male,2,1.0,2,Sepsis,Hypertension,Home,Private Insurance,9,1,1,1
+7931,74.12400749516284,Female,2,1.0,1,Stroke,Diabetes,Home,Medicare,7,1,0,0
+622,72.07202535703993,Male,0,11.802511094836754,3,Sepsis,Anemia,Home,Self-pay,1,1,0,1
+7236,84.295732054933,Male,0,7.868280114006546,0,Kidney Disease,Depression,Skilled Nursing Facility,Medicaid,4,1,1,1
+2499,76.85557844077567,Male,3,5.714548670429892,1,Cardiac Arrhythmia,Hypertension,Skilled Nursing Facility,Medicare,6,1,0,1
+714,70.98704171528107,Male,1,15.678551487355058,4,Sepsis,Anemia,Home,Self-pay,4,1,1,1
+8404,62.46088342501063,Male,1,1.0,1,Kidney Disease,Hypertension,Home,Medicare,4,1,1,1
+2856,57.30205453229906,Female,3,1.4308400208313585,1,Heart Failure,Depression,Home,Private Insurance,8,0,0,1
+4270,78.94114977186223,Male,4,5.802065884346243,1,Sepsis,Diabetes,Rehabilitation,Medicaid,6,0,1,1
+2909,58.24980713006279,Male,3,4.707170008943125,3,Heart Failure,Asthma,Home,Medicare,4,0,1,1
+8081,54.53953658125744,Male,1,1.0,6,Cardiac Arrhythmia,Depression,Home,Medicaid,8,0,0,1
+4517,58.73854427015851,Male,4,6.58522915832394,2,Diabetes Complications,Osteoarthritis,Home,Medicare,7,1,0,1
+1262,66.14008087118617,Female,1,10.216644698759112,1,Cardiac Arrhythmia,Atrial Fibrillation,Home,Private Insurance,4,1,1,1
+3161,55.9024491767639,Male,3,6.516096522851875,4,Heart Failure,Diabetes,Skilled Nursing Facility,Medicare,5,0,0,1
+971,66.92156622366184,Female,0,2.057126895469548,1,Heart Failure,Chronic Kidney Disease,Home,Private Insurance,6,1,1,1
+3913,80.14207682893954,Female,1,10.546871629733818,2,Cardiac Arrhythmia,Depression,Home,Medicare,5,1,1,0
+5199,52.30348547811532,Male,2,3.740146860381301,3,COPD Exacerbation,None,Home,Medicare,9,1,1,1
+8847,59.84365220734835,Female,3,1.2365797569854569,1,Sepsis,Anemia,Home,Medicaid,5,1,0,1
+260,76.61951080144006,Female,3,1.0379130946220647,1,Fracture,Chronic Kidney Disease,Home,Medicare,1,1,0,1
+3791,73.79248700589174,Male,2,1.1122199528850367,1,Heart Failure,Chronic Kidney Disease,Home,Medicare,4,1,1,0
+9203,57.64081648960021,Female,1,1.7829603891534136,1,Cardiac Arrhythmia,Diabetes,Home,Private Insurance,4,1,1,1
+488,48.77677994578407,Male,1,1.0,3,Heart Failure,None,Home,Private Insurance,4,0,0,0
+7908,60.82440548588159,Female,1,1.0,2,Cardiac Arrhythmia,Anemia,Rehabilitation,Private Insurance,5,1,1,0
+519,66.48998458143839,Male,2,11.008817793459167,3,Kidney Disease,Chronic Kidney Disease,Home,Medicare,5,0,1,1
+8343,95.0,Female,1,16.796408025965327,0,Gastrointestinal Bleeding,Chronic Kidney Disease,Transfer to Another Hospital,Medicare,7,1,1,0
+312,81.48165277980786,Female,3,1.9954708392981804,2,Sepsis,Chronic Kidney Disease,Skilled Nursing Facility,Private Insurance,4,0,1,1
+3232,34.612881903329345,Male,3,1.7547194815283635,1,Cardiac Arrhythmia,None,Home,Private Insurance,8,0,0,1
+7933,62.38028081477558,Female,0,19.910417067205657,1,COPD Exacerbation,Atrial Fibrillation,Rehabilitation,Self-pay,3,1,0,0
+7458,76.39250056274183,Male,1,7.810793367699657,3,Kidney Disease,Coronary Artery Disease,Skilled Nursing Facility,Medicare,4,0,0,1
+9784,69.84870781300343,Male,3,3.5927476179086435,1,Heart Failure,Coronary Artery Disease,Home,Medicare,4,1,1,1
+5184,70.51265615810904,Female,2,7.117332494281029,7,Pneumonia,Hypertension,Home,Medicare,4,1,0,0
+8077,63.75953382472402,Female,2,17.112011818353807,2,Sepsis,Anemia,Home,Medicare,4,1,1,1
+6502,46.847592455286716,Female,1,1.3431152862819782,0,Fracture,Coronary Artery Disease,Home,Medicare,6,0,1,1
+6791,63.67183678125481,Male,5,1.2002419284429497,2,Cardiac Arrhythmia,Coronary Artery Disease,Home,Medicaid,5,1,0,1
+7773,60.64337776983276,Male,0,1.0,3,Cardiac Arrhythmia,Diabetes,Home,Medicaid,8,1,1,0
+2738,70.13506751734432,Male,1,5.855670473601634,2,Diabetes Complications,Asthma,Home,Private Insurance,7,1,1,1
+7842,58.28183532602062,Male,2,1.9166149231710428,1,Heart Failure,Diabetes,Home,Medicare,6,0,1,0
+6262,76.59859979998639,Female,0,1.0,0,Stroke,Chronic Kidney Disease,Home,Medicare,6,0,1,1
+8206,58.300354297780906,Female,2,6.294383987868956,3,COPD Exacerbation,Hypertension,Skilled Nursing Facility,Private Insurance,2,1,0,1
+1248,53.45040153412038,Female,2,4.77110387025092,1,Cardiac Arrhythmia,Hypertension,Home,Medicare,5,1,1,0
+9336,62.190045352680485,Female,2,4.085089623604842,1,Pneumonia,Depression,Home,Medicare,11,1,0,0
+4195,29.19605194706491,Male,1,2.7257102960542983,1,Cardiac Arrhythmia,Hypertension,Home,Private Insurance,14,0,1,1
+8001,64.50462104420659,Female,3,1.0,1,Pneumonia,Hypertension,Skilled Nursing Facility,Private Insurance,9,1,0,1
+7378,74.1370327858027,Female,3,1.6978922630696813,1,Sepsis,Depression,Home,Medicare,7,1,1,1
+3435,95.0,Female,4,3.3972748972244755,2,Gastrointestinal Bleeding,Chronic Kidney Disease,Home,Medicare,8,0,1,1
+5382,55.70341807619184,Female,1,7.505539633581082,1,COPD Exacerbation,Anemia,Home,Medicare,2,0,1,1
+959,73.54650920348305,Female,2,1.0,2,Diabetes Complications,Atrial Fibrillation,Home,Private Insurance,7,1,0,0
+417,88.26727963283784,Male,4,5.983814764262623,4,Gastrointestinal Bleeding,Asthma,Home,Private Insurance,2,1,1,0
+5742,50.111329899067655,Female,3,1.0,4,Gastrointestinal Bleeding,Diabetes,Home,Medicare,8,1,1,1
+6728,61.647912421445916,Female,0,5.42426079322075,2,COPD Exacerbation,Coronary Artery Disease,Home,Medicaid,7,1,0,1
+4382,67.64284733754037,Male,1,1.3281084088137172,0,Stroke,Atrial Fibrillation,Home,Medicare,6,0,0,1
+5197,80.44160833890561,Female,1,1.0,4,Fracture,Coronary Artery Disease,Home,Private Insurance,5,1,1,1
+1113,78.05101596033131,Female,0,10.582138807657893,0,COPD Exacerbation,Chronic Kidney Disease,Home,Medicare,7,1,1,1
+2689,76.35183019980472,Female,1,2.7042449320894253,2,Sepsis,Asthma,Home,Private Insurance,8,1,0,1
+6473,66.94052010055728,Female,2,1.5318959754489805,2,Heart Failure,Anemia,Home,Private Insurance,4,1,1,1
+8820,69.01213083347092,Male,2,1.645309620303621,0,Heart Failure,Hypertension,Home,Private Insurance,6,1,0,1
+7808,90.84612076469375,Female,1,3.482529439192812,0,Diabetes Complications,Chronic Kidney Disease,Skilled Nursing Facility,Medicaid,9,1,1,1
+3411,54.87598971814172,Female,2,2.58533110946063,2,Kidney Disease,Depression,Home,Medicare,6,0,1,0
+81,61.70492168243732,Male,3,2.2613010856597997,1,Stroke,Atrial Fibrillation,Skilled Nursing Facility,Private Insurance,7,1,1,1
+4614,57.314386389849595,Male,0,3.194727131046146,2,Kidney Disease,Anemia,Long-term Care,Medicare,7,1,0,1
+1374,40.796579031848886,Male,1,8.396495939293965,3,Heart Failure,None,Rehabilitation,Private Insurance,6,1,0,1
+1510,87.16295121582893,Female,2,4.01755680104014,1,Diabetes Complications,Atrial Fibrillation,Home,Medicaid,7,0,1,1
+6443,44.249888345425845,Female,1,2.784368735921995,2,Gastrointestinal Bleeding,Diabetes,Skilled Nursing Facility,Private Insurance,5,0,1,0
+3071,45.96004255179951,Male,0,4.61803599468893,0,Cardiac Arrhythmia,Osteoarthritis,Skilled Nursing Facility,Private Insurance,5,1,1,0
+3016,80.57568276528976,Female,0,1.040216670909568,5,Cardiac Arrhythmia,Hypertension,Long-term Care,Medicare,6,1,1,1
+4823,52.31490343258831,Female,4,9.368299021712726,1,Stroke,Osteoarthritis,Skilled Nursing Facility,Medicare,5,0,1,0
+7822,77.8002346601022,Male,2,4.407263634715503,0,Pneumonia,Hypertension,Home,Medicare,4,1,0,0
+93,54.469203591839715,Male,2,2.6965774688598936,1,Heart Failure,Diabetes,Skilled Nursing Facility,Private Insurance,6,0,1,1
+9421,69.38223263178197,Female,1,3.9921026716899464,0,Stroke,Depression,Home,Medicare,5,0,1,1
+6600,91.11412229895487,Female,1,8.403760881358584,1,Fracture,Hypertension,Home,Medicare,8,1,1,1
+4443,73.27828957733232,Female,0,7.087094614218143,1,Diabetes Complications,Osteoarthritis,Home,Medicare,5,0,1,0
+7602,57.363592920326454,Male,0,2.7931114931791265,1,Heart Failure,Hypertension,Skilled Nursing Facility,Private Insurance,12,0,1,1
+3835,50.44813609430535,Female,2,30.0,2,Gastrointestinal Bleeding,Depression,Home,Medicare,11,0,0,1
+9702,71.70055416213717,Female,1,3.4773282667053977,1,Heart Failure,Osteoarthritis,Home,Medicare,6,1,0,1
+4322,63.391028512835874,Female,3,2.0999496332120073,2,Heart Failure,Anemia,Home,Medicaid,6,1,0,1
+3394,63.865015935112545,Male,3,6.002284852700761,2,Kidney Disease,Atrial Fibrillation,Home,Medicare,4,1,0,1
+4752,61.155787636226414,Female,1,4.847773531050493,4,Gastrointestinal Bleeding,Diabetes,Rehabilitation,Medicare,4,1,0,0
+7229,67.40974910529675,Male,6,4.030945290726995,2,Sepsis,Hypertension,Home,Medicare,4,1,1,1
+9191,50.90652249119063,Female,2,3.299483803380338,1,Kidney Disease,Diabetes,Home,Medicare,10,1,1,0
+2361,49.559427377268925,Female,0,7.30188691604801,0,Cardiac Arrhythmia,Chronic Kidney Disease,Skilled Nursing Facility,Private Insurance,7,1,0,0
+1148,43.39923676108558,Male,1,1.4820684121159446,2,Pneumonia,Coronary Artery Disease,Home,Private Insurance,4,1,1,1
+5666,43.456192026078234,Male,1,2.510308881467252,1,Heart Failure,Osteoarthritis,Home,Medicare,6,0,1,1
+8075,33.914672274560026,Female,1,1.0,0,Sepsis,Hypertension,Rehabilitation,Self-pay,7,1,1,1
+4943,66.2424885577715,Male,1,1.0,1,Cardiac Arrhythmia,Anemia,Home,Medicaid,4,1,0,1
+3663,70.60022839567097,Male,2,3.8116341785566172,2,Gastrointestinal Bleeding,Atrial Fibrillation,Long-term Care,Private Insurance,6,0,1,0
+1563,28.636396095905877,Male,3,3.0776619684299162,1,Kidney Disease,Coronary Artery Disease,Home,Other,2,1,1,1
+4113,88.3818377674534,Male,1,5.396827744545921,2,Kidney Disease,Atrial Fibrillation,Home,Medicare,3,1,1,0
+9050,78.45195998049853,Female,3,2.97585121611321,3,Stroke,Anemia,Home,Medicare,4,0,1,0
+9276,36.99949119794087,Male,0,4.2327895565259706,2,Stroke,Hypertension,Home,Medicare,5,1,1,1
+8538,90.46435669564012,Male,1,7.338694031510546,1,Cardiac Arrhythmia,Diabetes,Home,Medicaid,5,1,1,1
+795,48.784151893876064,Male,1,1.0,1,Fracture,Anemia,Home,Medicaid,6,0,0,1
+5854,50.32117415017019,Male,2,5.164821125458609,5,Pneumonia,Hypertension,Skilled Nursing Facility,Medicare,8,0,1,1
+7619,45.305472050790904,Female,1,5.820520731901924,3,Stroke,Hypertension,Home,Medicare,6,1,1,1
+1594,78.55902261629294,Female,0,17.455662114376235,2,Pneumonia,Hypertension,Skilled Nursing Facility,Private Insurance,6,0,1,1
+7418,51.32574046769146,Female,1,1.0,3,Pneumonia,Diabetes,Skilled Nursing Facility,Private Insurance,0,1,1,1
+5267,81.3816017597364,Female,2,6.5974354294183435,0,COPD Exacerbation,Hypertension,Home,Medicare,9,1,1,1
+7147,73.844588470361,Female,2,2.1426733571422045,5,Sepsis,Chronic Kidney Disease,Home,Private Insurance,6,1,0,1
+89,57.05359694349442,Male,0,25.875355881270444,4,Heart Failure,Diabetes,Home,Medicaid,1,1,1,1
+8695,64.48153640234295,Male,0,5.034596097789178,3,Stroke,Atrial Fibrillation,Rehabilitation,Medicare,9,0,0,0
+9732,82.3487247739136,Female,0,4.1601170218758075,3,COPD Exacerbation,Asthma,Rehabilitation,Medicaid,8,1,1,1
+9446,38.90862133651583,Female,2,10.663119983788308,2,Sepsis,Diabetes,Home,Medicare,3,1,1,0
+6754,70.48639979139374,Female,0,11.105977186686868,2,Cardiac Arrhythmia,Depression,Hospice,Medicare,4,0,1,0
+3502,55.59029831073046,Female,4,1.675423000191694,5,COPD Exacerbation,Coronary Artery Disease,Rehabilitation,Medicaid,10,1,1,0
+2234,78.38896007448965,Male,0,3.4656853726622145,2,Kidney Disease,Anemia,Home,Medicaid,7,0,1,1
+2803,70.24700036851861,Male,1,7.853064232015553,3,Diabetes Complications,Atrial Fibrillation,Home,Private Insurance,4,1,0,0
+4424,79.18804465526219,Female,1,8.843536427191575,1,Kidney Disease,Depression,Skilled Nursing Facility,Medicaid,3,1,0,1
+5663,65.11044022135351,Female,1,2.1624390465134673,3,Stroke,Hypertension,Home,Self-pay,10,0,0,1
+7170,65.57832753176477,Male,2,1.0,0,Diabetes Complications,Coronary Artery Disease,Home,Medicare,6,1,0,0
+8337,50.44593011137642,Male,0,5.518381897257499,0,Heart Failure,Hypertension,Skilled Nursing Facility,Medicaid,8,1,1,0
+2148,52.57254462829631,Male,2,6.406285151145191,1,Cardiac Arrhythmia,Hypertension,Home,Medicare,7,1,1,1
+7969,58.928069308695605,Female,3,1.8166172838846626,2,Gastrointestinal Bleeding,Diabetes,Home,Private Insurance,12,0,1,0
+6551,64.75665323606088,Female,2,6.848689871765473,1,Stroke,Hypertension,Home,Private Insurance,5,1,1,1
+7643,58.36116060838766,Male,0,9.391914223345774,3,Cardiac Arrhythmia,Diabetes,Home,Medicare,7,0,1,1
+6164,42.012225847555044,Female,2,5.664139057508565,0,Diabetes Complications,Chronic Kidney Disease,Skilled Nursing Facility,Medicare,6,1,1,0
+1495,88.13164928851813,Female,3,1.0,3,Gastrointestinal Bleeding,Asthma,Skilled Nursing Facility,Medicaid,3,1,0,0
+7696,86.83400718885947,Female,7,13.861709058636366,2,Stroke,None,Home,Medicare,2,1,1,1
+7094,82.86891022447749,Female,2,3.4382477970966923,2,Diabetes Complications,Anemia,Skilled Nursing Facility,Medicare,2,1,0,1
+1409,60.15980241736796,Female,1,2.1248204753249125,1,Kidney Disease,Hypertension,Home,Medicaid,7,1,1,0
+6691,72.09718179901681,Male,1,12.873057351556113,4,Gastrointestinal Bleeding,Chronic Kidney Disease,Rehabilitation,Private Insurance,8,1,1,1
+3401,72.37144179080299,Male,2,1.2606565158722631,2,Diabetes Complications,Depression,Transfer to Another Hospital,Medicare,6,1,1,1
+109,68.86325586084146,Male,1,1.0729033465526676,2,COPD Exacerbation,Diabetes,Skilled Nursing Facility,Medicare,3,0,1,0
+5636,75.60548539416178,Female,2,1.0,6,Kidney Disease,Anemia,Rehabilitation,Medicare,7,1,1,1
+8482,64.51278446236859,Male,3,5.829477966640903,1,COPD Exacerbation,None,Long-term Care,Private Insurance,7,1,1,0
+6604,71.32575399504645,Female,0,1.0,1,Cardiac Arrhythmia,Atrial Fibrillation,Home,Medicare,3,0,1,0
+1091,63.92598110878904,Male,0,12.728788990634461,3,Heart Failure,Diabetes,Home,Medicare,10,0,1,1
+5560,76.6267268238363,Female,1,5.405257545177969,4,Heart Failure,Hypertension,Hospice,Medicaid,1,0,0,1
+9412,51.390101609416014,Male,0,9.95892416095331,2,Sepsis,Asthma,Home,Medicare,6,1,1,0
+8143,43.30252694688969,Male,1,1.0,1,Heart Failure,Chronic Kidney Disease,Home,Medicaid,6,1,0,0
+8664,89.9597941971215,Male,0,1.0,2,Kidney Disease,Chronic Kidney Disease,Home,Medicaid,9,0,1,0
+6596,84.92249080935999,Male,3,1.2036412184725942,6,Heart Failure,Atrial Fibrillation,Home,Private Insurance,11,0,1,1
+624,85.18130069232467,Male,1,23.725657637608222,0,Pneumonia,Hypertension,Home,Private Insurance,8,1,0,1
+6871,71.13597407501085,Male,0,13.068465565028644,2,Heart Failure,Diabetes,Home,Medicare,5,1,1,1
+4814,52.940773779087785,Female,5,20.35366804446923,4,Kidney Disease,Chronic Kidney Disease,Home,Medicaid,6,1,0,1
+6553,70.96095535188851,Male,4,16.50099809169731,3,Heart Failure,Hypertension,Home,Private Insurance,8,1,0,1
+7530,34.25788271495479,Male,0,5.906907501716732,1,Stroke,Chronic Kidney Disease,Home,Medicare,9,0,1,1
+5796,63.407088649403704,Male,0,11.714127937780447,2,COPD Exacerbation,Hypertension,Skilled Nursing Facility,Medicaid,6,1,1,0
+7437,53.41186832236646,Female,1,3.488934189521151,4,Kidney Disease,Coronary Artery Disease,Home,Private Insurance,11,1,0,1
+4218,57.77351043359787,Male,1,2.6203923728713505,2,Heart Failure,Coronary Artery Disease,Home,Private Insurance,4,1,0,1
+5941,45.18682466934024,Female,2,1.0,3,Pneumonia,Diabetes,Home,Medicare,8,1,1,1
+8501,95.0,Female,1,9.979302883854173,3,Kidney Disease,None,Long-term Care,Medicare,3,1,1,1
+6429,85.29200802345088,Female,5,7.385479408187611,1,Gastrointestinal Bleeding,Chronic Kidney Disease,Skilled Nursing Facility,Medicare,9,0,1,0
+6827,42.56687695252694,Male,1,6.19656117294224,1,Diabetes Complications,Diabetes,Home,Private Insurance,2,1,0,0
+4131,61.354082016787004,Male,4,3.245663028513243,0,Kidney Disease,Coronary Artery Disease,Rehabilitation,Private Insurance,4,1,0,0
+7802,54.80167190395721,Male,1,4.594155616674589,1,Diabetes Complications,Diabetes,Rehabilitation,Medicare,10,1,1,0
+7754,54.12708374299922,Female,2,9.84053781916517,4,Cardiac Arrhythmia,Asthma,Home,Private Insurance,9,1,1,1
+4722,72.76992164587178,Male,3,3.0688669314006285,1,Stroke,Osteoarthritis,Transfer to Another Hospital,Other,5,1,0,1
+1651,73.69449759820364,Female,3,5.226175543642059,4,Heart Failure,Hypertension,Long-term Care,Medicare,6,1,1,0
+4141,74.2832944703473,Female,1,5.717696941347414,1,Kidney Disease,Asthma,Rehabilitation,Private Insurance,4,0,0,1
+1618,53.72313424857224,Female,2,1.0,2,Gastrointestinal Bleeding,Coronary Artery Disease,Home,Private Insurance,9,0,0,0
+2030,57.62545721551929,Male,3,4.719553301679592,2,COPD Exacerbation,Asthma,Rehabilitation,Medicare,4,1,1,1
+8518,84.32650433755083,Male,1,8.862040253826413,1,Heart Failure,Depression,Home,Medicare,5,1,1,0
+4576,61.67695103624393,Male,3,2.057520911552107,4,Cardiac Arrhythmia,None,Skilled Nursing Facility,Medicare,6,0,1,0
+3993,35.36768343174294,Female,1,1.0,0,Cardiac Arrhythmia,Diabetes,Long-term Care,Private Insurance,5,1,0,0
+7377,71.96376857184505,Male,3,3.1941439730374874,5,Heart Failure,Atrial Fibrillation,Skilled Nursing Facility,Medicare,5,1,1,1
+6150,68.86401286097194,Male,0,18.328571460462133,5,Heart Failure,Chronic Kidney Disease,Skilled Nursing Facility,Medicare,9,1,0,1
+4909,69.017654567995,Male,4,17.15611650015787,2,Gastrointestinal Bleeding,None,Skilled Nursing Facility,Medicare,5,1,1,1
+5027,49.52050574229231,Male,1,7.865183357839154,3,Sepsis,Diabetes,Home,Medicare,11,1,0,1
+8261,57.22043003773136,Male,0,1.0,2,Heart Failure,Asthma,Home,Medicare,6,1,0,1
+4732,64.25179768807824,Female,1,1.0,0,Gastrointestinal Bleeding,Coronary Artery Disease,Skilled Nursing Facility,Medicare,3,1,1,0
+7549,76.09916077068975,Female,2,6.330420448020596,1,Pneumonia,Hypertension,Long-term Care,Private Insurance,4,1,1,1
+8135,42.04581296105319,Male,1,1.0,1,Sepsis,Coronary Artery Disease,Skilled Nursing Facility,Private Insurance,3,1,0,1
+1607,66.84005473992194,Male,1,3.4411343230200493,2,COPD Exacerbation,Depression,Skilled Nursing Facility,Private Insurance,1,1,1,1
+4774,65.29071856547039,Female,2,9.349017506414445,3,Diabetes Complications,Hypertension,Long-term Care,Medicare,3,1,1,1
+8110,71.22176693118861,Male,1,1.0,0,Stroke,Hypertension,Rehabilitation,Private Insurance,4,1,1,0
+6952,82.5675144905922,Female,2,4.400807182800131,1,Heart Failure,None,Home,Medicaid,5,0,1,0
+6005,61.78774533933217,Male,3,6.630136914460668,1,Heart Failure,Asthma,Skilled Nursing Facility,Private Insurance,3,0,0,1
+7729,70.58972279720082,Male,0,2.6353848588272872,7,Heart Failure,None,Skilled Nursing Facility,Medicare,6,0,0,1
+3542,86.76502157197004,Male,2,23.787866648733388,1,Cardiac Arrhythmia,Depression,Home,Private Insurance,3,1,0,0
+389,79.25635757279075,Male,2,1.0,2,Kidney Disease,Coronary Artery Disease,Skilled Nursing Facility,Other,7,1,1,0
+1795,68.19794942356533,Male,2,4.018402296442627,1,Kidney Disease,Depression,Home,Private Insurance,5,1,0,1
+8732,63.037991094095666,Female,1,3.772278401625104,1,Stroke,Diabetes,Home,Private Insurance,6,1,1,1
+4920,84.3911793427731,Female,0,8.13841493096254,0,Stroke,Atrial Fibrillation,Skilled Nursing Facility,Private Insurance,3,1,1,1
+5538,59.69471360649491,Male,1,21.135862906615507,4,Heart Failure,Osteoarthritis,Hospice,Medicaid,6,1,1,0
+3873,48.539475215434,Male,0,3.891164533377229,0,COPD Exacerbation,Asthma,Skilled Nursing Facility,Private Insurance,4,1,0,1
+8869,65.66828248356727,Female,1,8.80237281584157,1,Kidney Disease,Diabetes,Home,Private Insurance,7,1,0,1
+2255,46.214098333803214,Female,1,3.7437408318881067,2,Sepsis,Diabetes,Rehabilitation,Medicare,5,0,0,1
+3413,94.873299533071,Female,3,3.5917830142187674,1,Heart Failure,Anemia,Skilled Nursing Facility,Medicare,5,0,0,0
+5460,61.94808288379543,Female,1,4.686901667065747,1,Cardiac Arrhythmia,Asthma,Home,Medicare,6,0,1,0
+4956,44.16051904683514,Female,2,1.0,2,Kidney Disease,Chronic Kidney Disease,Home,Private Insurance,6,1,1,1
+7397,85.82996780153724,Female,1,4.149177887595937,1,Stroke,Coronary Artery Disease,Home,Medicare,6,0,1,1
+5415,54.35853264007286,Female,2,11.588081015809149,4,Heart Failure,Osteoarthritis,Home,Private Insurance,4,0,1,0
+7400,85.48289693789398,Female,3,1.0205254959119041,2,Kidney Disease,Coronary Artery Disease,Skilled Nursing Facility,Medicare,8,1,0,1
+7415,95.0,Male,2,14.676526773914302,2,Gastrointestinal Bleeding,Diabetes,Rehabilitation,Private Insurance,8,0,0,1
+9101,59.88360601787588,Male,5,3.2884793019063734,1,Gastrointestinal Bleeding,Hypertension,Home,Private Insurance,9,1,1,1
+4852,95.0,Male,1,2.2053964466821725,1,Gastrointestinal Bleeding,Anemia,Home,Private Insurance,5,1,1,1
+2026,67.75774317130542,Female,0,2.1894443672310784,1,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Medicaid,12,1,1,1
+2616,75.0251073307712,Male,0,14.843699474967968,1,Kidney Disease,Coronary Artery Disease,Rehabilitation,Private Insurance,6,0,1,1
+7389,71.58725200550626,Male,2,2.4834137122558566,1,Pneumonia,Hypertension,Home,Private Insurance,6,1,1,0
+2927,63.25656435317063,Male,3,30.0,1,Sepsis,Anemia,Home,Private Insurance,3,0,1,1
+1122,82.8054545834057,Female,0,1.0631484132888946,0,Pneumonia,Depression,Home,Medicaid,8,0,1,1
+2911,56.969973694756646,Female,4,2.0766865812818955,3,Heart Failure,Chronic Kidney Disease,Home,Medicare,4,1,1,1
+8147,74.41520626811712,Male,1,9.20967346746501,0,COPD Exacerbation,Chronic Kidney Disease,Home,Private Insurance,8,0,0,1
+7384,53.06016634986869,Female,2,9.07108208945909,1,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Self-pay,4,1,0,1
+3483,59.580341570490646,Female,0,7.618180827163249,2,Pneumonia,Diabetes,Rehabilitation,Private Insurance,8,1,1,1
+796,80.79729279999356,Female,3,4.291749658502047,1,Kidney Disease,Hypertension,Rehabilitation,Private Insurance,6,1,1,1
+1576,64.46537776553775,Male,3,1.0,2,Cardiac Arrhythmia,Coronary Artery Disease,Home,Medicaid,7,1,1,1
+6177,62.64462757332938,Female,0,1.0,6,Kidney Disease,Diabetes,Home,Private Insurance,6,1,0,1
+6267,66.10005117167205,Male,5,6.923654236955087,4,Gastrointestinal Bleeding,Coronary Artery Disease,Rehabilitation,Private Insurance,2,0,0,1
+2459,72.49527665454401,Female,1,9.394324068681662,2,Gastrointestinal Bleeding,Chronic Kidney Disease,Home,Private Insurance,4,1,0,1
+3313,95.0,Female,3,2.790719708428297,3,Gastrointestinal Bleeding,None,Transfer to Another Hospital,Private Insurance,3,1,0,0
+1254,70.61084854771359,Male,3,2.259962688936214,1,Diabetes Complications,Diabetes,Home,Private Insurance,9,0,0,1
+6835,70.78955138853314,Female,2,1.8780798171103184,0,Pneumonia,Coronary Artery Disease,Home,Medicare,4,0,1,0
+8795,47.620951045107724,Female,2,12.198996280453073,4,Fracture,Chronic Kidney Disease,Home,Medicaid,4,1,1,0
+3838,70.69651454061344,Male,0,6.056377266470104,3,COPD Exacerbation,Hypertension,Home,Medicaid,5,0,1,0
+4399,81.20084088708965,Female,1,17.256355397037243,2,Heart Failure,Coronary Artery Disease,Home,Medicare,3,1,0,1
+3596,82.19661305601092,Female,0,21.005320735918392,1,Stroke,Atrial Fibrillation,Home,Private Insurance,3,1,1,1
+6622,67.88977298972037,Female,3,4.802565112383489,2,Pneumonia,Chronic Kidney Disease,Transfer to Another Hospital,Private Insurance,4,0,0,0
+8383,66.38941381923385,Female,2,6.299525511625005,4,Fracture,Coronary Artery Disease,Skilled Nursing Facility,Medicare,9,1,1,0
+2125,65.3369883921807,Female,2,1.0,2,Kidney Disease,Chronic Kidney Disease,Transfer to Another Hospital,Medicare,2,0,1,0
+3239,67.77065712171625,Female,1,1.3887897927974397,2,Cardiac Arrhythmia,Atrial Fibrillation,Home,Medicare,2,1,1,1
+5404,66.3664040938387,Female,0,4.150095693193093,1,Heart Failure,Diabetes,Home,Private Insurance,2,0,0,1
+5999,72.01925633197777,Female,1,1.0,1,Cardiac Arrhythmia,Depression,Rehabilitation,Private Insurance,3,1,0,0
+5939,83.66847740532883,Female,2,2.1971283378744424,1,Diabetes Complications,Atrial Fibrillation,Home,Medicare,9,0,1,1
+2046,81.81546000986707,Male,1,6.077631954005069,3,Cardiac Arrhythmia,Chronic Kidney Disease,Skilled Nursing Facility,Private Insurance,5,1,1,0
+1579,53.981126348029264,Male,3,6.909672262616384,2,Diabetes Complications,Chronic Kidney Disease,Home,Medicare,7,1,1,1
+15,39.12623251230451,Male,0,11.021597849622369,1,Sepsis,Atrial Fibrillation,Home,Medicare,3,1,0,1
+2674,56.91737215710893,Male,2,1.066619345359976,3,Heart Failure,Coronary Artery Disease,Skilled Nursing Facility,Private Insurance,8,0,1,0
+7017,64.47355299823109,Male,4,3.583409817287653,1,COPD Exacerbation,Chronic Kidney Disease,Home,Medicaid,5,1,1,1
+8721,60.35735171109156,Female,1,8.3507723195137,0,COPD Exacerbation,Chronic Kidney Disease,Home,Private Insurance,6,1,1,0
+8850,75.03627815401286,Male,3,2.002438219465974,3,Kidney Disease,Anemia,Home,Medicare,3,0,0,1
+4813,74.89176861670417,Female,0,6.271050517496444,3,Heart Failure,Coronary Artery Disease,Hospice,Medicaid,4,0,0,1
+1085,70.7290317834733,Male,0,2.1674526398079257,2,Cardiac Arrhythmia,Chronic Kidney Disease,Long-term Care,Medicare,2,1,1,1
+4984,62.79192081971604,Male,1,6.984190826708444,1,Fracture,Diabetes,Home,Medicare,9,0,1,1
+7156,33.929342309927634,Female,1,1.0,0,Diabetes Complications,Diabetes,Home,Private Insurance,1,1,0,1
+2885,23.78742735912148,Male,1,4.144552913018877,0,Kidney Disease,None,Skilled Nursing Facility,Private Insurance,6,1,1,1
+334,54.842574327318324,Male,1,2.7937852679559416,2,Diabetes Complications,Hypertension,Home,Medicare,6,1,0,1
+7205,38.844910964051955,Male,0,4.641917133919785,2,Heart Failure,Coronary Artery Disease,Home,Medicare,5,0,1,1
+4368,65.48610520010205,Female,2,3.4416864829178757,2,Stroke,Chronic Kidney Disease,Home,Private Insurance,7,1,0,1
+3080,61.27207072888326,Male,0,4.705206667306107,1,Pneumonia,Atrial Fibrillation,Skilled Nursing Facility,Medicaid,2,1,1,1
+7204,52.34219183862651,Male,2,7.916882542774575,4,Diabetes Complications,Diabetes,Home,Medicare,4,1,0,1
+9910,86.21043703342981,Female,3,1.0,2,Fracture,Hypertension,Skilled Nursing Facility,Medicare,6,1,0,1
+8865,72.07086894147486,Male,1,3.2938437806875824,0,Pneumonia,Chronic Kidney Disease,Home,Medicare,5,1,0,1
+264,49.63418537998565,Female,1,1.0,1,COPD Exacerbation,Depression,Home,Medicare,8,1,1,1
+4338,72.54878097124258,Female,1,1.0,3,Pneumonia,None,Home,Medicare,6,1,0,0
+8896,95.0,Male,1,16.681464330443948,3,Fracture,Diabetes,Transfer to Another Hospital,Private Insurance,7,1,0,0
+8448,95.0,Male,1,5.834713384416455,2,COPD Exacerbation,Anemia,Home,Medicare,6,0,0,1
+5904,80.90215728006905,Male,2,4.09430291979279,1,Sepsis,Atrial Fibrillation,Home,Medicare,6,1,1,1
+1499,80.36093788717194,Male,1,6.6769665842508,1,Gastrointestinal Bleeding,Diabetes,Home,Other,2,1,0,1
+4191,70.9369827306462,Female,3,8.535422593286278,3,Cardiac Arrhythmia,Hypertension,Home,Medicare,6,1,0,1
+7486,55.5886889836044,Female,1,10.41636252130358,2,Stroke,Chronic Kidney Disease,Home,Medicaid,5,0,0,0
+9644,65.95553539648657,Female,0,1.4020498450333347,1,Stroke,Coronary Artery Disease,Home,Medicare,6,0,0,1
+8311,51.46018460018271,Male,1,1.0,2,Fracture,Anemia,Home,Private Insurance,7,1,1,0
+7591,52.30253295696639,Female,2,20.07081655630994,0,Fracture,Diabetes,Home,Private Insurance,8,0,1,0
+501,78.89266321297463,Female,0,9.238005181991573,2,Stroke,Hypertension,Hospice,Private Insurance,3,1,0,1
+9156,58.0571557142843,Male,3,3.558802306081284,1,Gastrointestinal Bleeding,Osteoarthritis,Home,Medicaid,11,0,0,1
+9415,46.63419089963068,Female,2,22.487259612630695,0,Pneumonia,Hypertension,Home,Medicare,5,0,1,1
+3096,84.19197397486627,Male,3,6.364588758636357,0,Sepsis,Depression,Home,Medicare,8,1,1,1
+4632,56.91042478305094,Female,1,7.573201026803932,2,Heart Failure,Diabetes,Home,Medicare,5,0,0,1
+368,65.18888601172692,Female,1,2.0658977525717064,3,Cardiac Arrhythmia,Anemia,Home,Medicare,2,1,1,1
+4059,79.42980783607761,Male,6,1.0,3,Cardiac Arrhythmia,Hypertension,Home,Private Insurance,6,0,1,0
+8175,57.93867351312827,Male,2,5.566786787713182,2,Heart Failure,Osteoarthritis,Home,Medicaid,3,1,1,0
+4631,41.82593979984862,Female,2,8.739696567019903,1,Diabetes Complications,Diabetes,Skilled Nursing Facility,Private Insurance,4,0,1,1
+6071,73.64677017683634,Female,1,1.0,5,Heart Failure,Chronic Kidney Disease,Home,Private Insurance,4,0,1,1
+2665,71.94809438148684,Female,2,6.127084256683668,3,Heart Failure,Diabetes,Home,Medicare,3,1,1,1
+1027,65.570052172523,Female,2,2.282548438509957,2,Pneumonia,Coronary Artery Disease,Home,Medicare,7,1,0,0
+5909,90.07021363156214,Female,0,21.573713974745914,1,Kidney Disease,Diabetes,Rehabilitation,Medicaid,9,1,1,1
+5051,75.93595467503546,Male,1,1.0,0,Diabetes Complications,Hypertension,Rehabilitation,Medicare,3,1,0,1
+6329,85.88058127380637,Male,3,1.0,2,Cardiac Arrhythmia,Coronary Artery Disease,Home,Private Insurance,5,1,0,1
+9734,46.32274136059871,Male,3,1.0,2,Cardiac Arrhythmia,Diabetes,Transfer to Another Hospital,Private Insurance,6,1,0,1
+1692,57.876445150662136,Female,0,4.370277268730022,3,Sepsis,Chronic Kidney Disease,Home,Private Insurance,10,1,1,1
+674,59.428387010063126,Male,0,1.7383728826157216,1,Heart Failure,Atrial Fibrillation,Home,Medicare,3,1,0,1
+5573,59.839040649436605,Female,2,3.80885484283552,1,Pneumonia,None,Home,Medicare,5,0,0,0
+5767,74.39652008680916,Female,2,3.9411840217071443,4,Cardiac Arrhythmia,Hypertension,Skilled Nursing Facility,Private Insurance,4,1,1,1
+5157,67.06028719110554,Male,1,2.347323418308815,6,Diabetes Complications,Atrial Fibrillation,Home,Medicare,6,1,0,1
+734,39.46124593643239,Female,0,3.562075536057778,0,COPD Exacerbation,Coronary Artery Disease,Home,Medicare,7,1,0,1
+3527,62.03093406522977,Female,0,1.0,1,Kidney Disease,Anemia,Home,Self-pay,5,0,1,0
+569,36.938121184612164,Male,3,10.809462512350105,1,Heart Failure,Anemia,Hospice,Medicaid,9,1,1,1
+9188,70.87547024015709,Female,0,1.3721942500027553,1,COPD Exacerbation,Hypertension,Home,Private Insurance,9,0,1,1
+2923,62.079540558249775,Female,3,2.9355466461354447,3,Cardiac Arrhythmia,Anemia,Home,Self-pay,3,1,1,0
+7912,73.47183658861472,Female,1,3.7697640031651494,3,Heart Failure,Diabetes,Home,Medicare,4,1,1,1
+1559,87.39032853439282,Female,1,11.333193153286734,3,Cardiac Arrhythmia,Diabetes,Skilled Nursing Facility,Medicare,7,1,1,1
+102,58.69032015851961,Male,2,15.768442185845064,2,Sepsis,Hypertension,Rehabilitation,Medicare,3,1,1,1
+3008,41.790440165924515,Female,1,11.413056134625084,7,Kidney Disease,Coronary Artery Disease,Home,Private Insurance,4,0,0,0
+7202,65.9753694678317,Female,1,1.0,0,Kidney Disease,None,Rehabilitation,Private Insurance,9,0,0,1
+304,74.15555398150197,Female,1,1.9260950604791047,2,Pneumonia,Osteoarthritis,Skilled Nursing Facility,Private Insurance,6,1,1,0
+77,66.30570602357257,Female,2,3.6521510115886584,1,Pneumonia,Diabetes,Home,Medicare,3,1,0,1
+6755,35.87648299069668,Female,4,8.94722264645502,4,Fracture,Hypertension,Home,Medicare,7,1,0,1
+8630,54.73339396870727,Male,4,1.849423622413372,1,Pneumonia,Hypertension,Home,Medicare,2,1,1,1
+1209,43.9609209230046,Female,2,7.929564486839581,2,Pneumonia,None,Home,Private Insurance,4,1,1,0
+7743,55.53138295638949,Male,3,1.6670620290529292,4,Pneumonia,Hypertension,Home,Private Insurance,12,1,1,1
+8215,57.400477493181214,Female,1,4.471026019998268,2,Diabetes Complications,Anemia,Rehabilitation,Medicare,6,1,1,1
+8945,50.17995772995589,Male,0,3.1660990130998945,0,Fracture,Atrial Fibrillation,Rehabilitation,Private Insurance,12,0,1,1
+8414,68.91150226224595,Female,2,2.514978294693369,1,Fracture,Diabetes,Home,Private Insurance,4,1,0,1
+1776,45.19966233168941,Female,0,5.158886886545265,3,Gastrointestinal Bleeding,Anemia,Home,Private Insurance,4,1,0,1
+3474,49.09092400405099,Male,0,7.8913934195325774,2,COPD Exacerbation,Diabetes,Hospice,Private Insurance,4,1,0,1
+484,68.05195453800835,Male,1,3.8631638406241207,1,Heart Failure,Chronic Kidney Disease,Long-term Care,Private Insurance,3,1,1,0
+2190,73.8282990465608,Female,2,2.3482801624092455,3,Kidney Disease,Coronary Artery Disease,Home,Medicare,4,1,0,0
+347,43.27873487754014,Female,4,5.878693268358141,0,Sepsis,Coronary Artery Disease,Rehabilitation,Private Insurance,7,1,1,1
+5482,71.75919574147082,Female,2,13.172487398490368,3,Kidney Disease,Atrial Fibrillation,Home,Private Insurance,8,1,1,1
+8362,68.85496168378745,Female,2,24.786187294721373,4,Stroke,Hypertension,Home,Medicare,9,1,0,0
+1473,62.989742499906235,Male,0,1.0840642104552072,5,Heart Failure,Chronic Kidney Disease,Home,Private Insurance,5,0,0,0
+5101,80.4315348713522,Male,1,4.413795800569973,1,Stroke,Coronary Artery Disease,Home,Medicare,4,1,1,0
+6766,71.20424386357521,Male,0,1.0,1,Kidney Disease,Depression,Rehabilitation,Private Insurance,5,1,0,0
+8707,68.07196815922876,Female,0,7.3176826380007896,1,Diabetes Complications,Chronic Kidney Disease,Home,Medicare,2,0,1,0
+4930,62.85111626953711,Male,4,12.27349054826748,4,Fracture,Anemia,Home,Medicare,5,1,0,1
+6330,66.66694062944768,Male,0,1.0,3,Kidney Disease,None,Rehabilitation,Self-pay,2,1,0,1
+2610,84.12312561918084,Female,1,1.601967257488264,2,Heart Failure,Atrial Fibrillation,Home,Private Insurance,3,0,0,1
+4,87.84544784612038,Male,1,11.68247100697438,1,Sepsis,Hypertension,Home,Medicare,4,0,1,1
+2214,58.218645007503795,Male,1,4.970868906845053,1,Kidney Disease,Hypertension,Skilled Nursing Facility,Private Insurance,2,1,0,1
+4828,76.96991824418355,Female,0,1.0,2,Diabetes Complications,Asthma,Home,Other,5,1,1,0
+857,52.51466640343657,Female,2,4.008977132098434,3,Kidney Disease,Coronary Artery Disease,Skilled Nursing Facility,Medicare,3,0,1,0
+6978,80.03354250054387,Female,1,1.0,2,Diabetes Complications,Diabetes,Home,Private Insurance,3,1,1,1
+5886,90.08398856146292,Female,1,4.44199981815084,2,Pneumonia,Hypertension,Skilled Nursing Facility,Private Insurance,6,0,1,1
+625,88.89779939959097,Female,2,1.0,1,Cardiac Arrhythmia,Atrial Fibrillation,Long-term Care,Medicaid,9,1,1,0
+291,61.87816624464087,Male,3,1.0,1,Diabetes Complications,Asthma,Home,Medicare,4,1,1,1
+2019,74.53127045313839,Male,0,1.72439298276129,2,Diabetes Complications,Depression,Home,Private Insurance,4,1,1,1
+669,25.23545287410482,Female,1,6.8066184215516925,0,Gastrointestinal Bleeding,Diabetes,Home,Medicare,9,1,1,1
+8922,70.89152544576686,Male,3,2.8266647340863695,1,Heart Failure,Asthma,Home,Medicare,9,1,1,1
+8265,31.762663624689978,Female,1,9.286368439512977,4,Cardiac Arrhythmia,Coronary Artery Disease,Skilled Nursing Facility,Medicare,2,1,1,0
+9697,66.85860224781607,Female,2,3.6767202159781314,1,Stroke,Hypertension,Hospice,Medicare,10,1,0,1
+1632,52.3046501751369,Female,1,2.1293153390444917,0,Kidney Disease,Coronary Artery Disease,Home,Medicaid,4,0,0,0
+5171,69.64842169070951,Female,3,3.4245929104466817,2,Kidney Disease,Chronic Kidney Disease,Home,Private Insurance,8,1,0,0
+7206,67.3523452414729,Male,0,1.124427152369246,3,Pneumonia,Diabetes,Skilled Nursing Facility,Private Insurance,9,1,1,0
+2523,70.51222498211456,Female,0,10.9267190152028,1,Stroke,Depression,Rehabilitation,Medicaid,9,0,0,1
+2216,68.98817344478073,Male,0,9.241204646588866,4,Kidney Disease,Atrial Fibrillation,Home,Private Insurance,11,1,1,0
+6969,64.12354821503767,Male,0,1.3376488330848795,3,Kidney Disease,Coronary Artery Disease,Skilled Nursing Facility,Medicare,3,0,1,1
+6497,79.95898351488309,Female,2,3.5476068177698385,1,Heart Failure,Asthma,Home,Private Insurance,6,0,1,1
+6214,45.43115834299291,Male,2,5.720843888279755,3,Heart Failure,Diabetes,Home,Medicare,7,1,1,1
+7033,72.51375993628787,Female,1,3.026757982457852,3,Heart Failure,Osteoarthritis,Home,Medicare,5,1,1,1
+7421,58.57522613303367,Female,1,1.0,1,Cardiac Arrhythmia,None,Rehabilitation,Medicaid,4,1,1,0
+1108,49.198766552395156,Female,1,1.0,1,COPD Exacerbation,Hypertension,Skilled Nursing Facility,Private Insurance,11,1,0,1
+451,64.05981354090243,Female,3,1.0,2,Pneumonia,Osteoarthritis,Skilled Nursing Facility,Private Insurance,4,1,1,1
+6290,60.27377108136615,Female,1,2.340622906397421,0,Heart Failure,Diabetes,Skilled Nursing Facility,Medicare,4,1,1,1
+9967,57.700532177160966,Male,1,2.75096988724498,5,Heart Failure,Hypertension,Home,Private Insurance,5,1,1,0
+136,88.2490160752631,Male,1,1.7082535963440781,2,COPD Exacerbation,None,Rehabilitation,Other,8,0,0,1
+1786,43.13672750802604,Female,3,12.177346957416406,5,Diabetes Complications,Hypertension,Home,Medicare,7,1,1,1
+3405,71.53963084250069,Female,4,1.0,1,Gastrointestinal Bleeding,Coronary Artery Disease,Home,Medicare,4,1,1,1
+2907,58.757083926721194,Male,1,1.0,5,Sepsis,Anemia,Rehabilitation,Medicaid,2,1,1,1
+8305,77.47248300397493,Male,0,2.501602974973267,2,COPD Exacerbation,Chronic Kidney Disease,Home,Private Insurance,3,1,1,1
+7493,55.960635430781636,Female,5,3.394832449547154,1,Sepsis,Osteoarthritis,Home,Private Insurance,4,0,1,1
+6101,56.18215542638,Female,0,2.0068954674361588,2,Gastrointestinal Bleeding,Diabetes,Home,Medicare,6,0,0,1
+4505,61.78898453408208,Male,2,1.3555726375199977,1,COPD Exacerbation,Atrial Fibrillation,Home,Medicare,6,0,0,1
+5054,60.93027532897554,Male,0,1.0,5,Heart Failure,Hypertension,Transfer to Another Hospital,Private Insurance,4,1,1,0
+5206,77.40854161486135,Male,3,6.2742404393565865,2,Fracture,Chronic Kidney Disease,Transfer to Another Hospital,Self-pay,7,0,1,1
+4081,74.50491537161088,Female,3,11.930115584007858,1,Pneumonia,Hypertension,Home,Medicare,5,0,0,0
+6919,91.26388912890715,Female,1,1.0,3,Pneumonia,None,Skilled Nursing Facility,Private Insurance,6,0,1,1
+6803,29.743162210634583,Male,2,1.0,0,Fracture,Osteoarthritis,Home,Medicare,4,1,0,1
+5207,82.39759949582516,Female,1,1.5156825642282117,3,Pneumonia,Diabetes,Home,Private Insurance,4,1,1,0
+533,64.00880302029024,Male,2,5.97990025308401,2,Kidney Disease,Diabetes,Rehabilitation,Medicaid,5,1,1,1
+4831,78.03158750886156,Male,1,4.481353708430607,1,Gastrointestinal Bleeding,Depression,Long-term Care,Medicare,8,1,0,0
+4039,64.6654957442292,Female,2,1.0,0,Diabetes Complications,Atrial Fibrillation,Home,Medicare,5,0,0,1
+4085,84.66751246703937,Male,1,20.998930891824532,1,COPD Exacerbation,Anemia,Home,Medicaid,7,1,0,1
+3205,50.71525428891805,Female,4,15.925387606220253,3,Stroke,Hypertension,Home,Medicare,5,0,0,1
+7111,50.31049654576047,Male,1,1.0,1,Cardiac Arrhythmia,Hypertension,Rehabilitation,Self-pay,8,1,1,1
+331,64.81629840729629,Male,1,7.786126209100729,3,COPD Exacerbation,Atrial Fibrillation,Rehabilitation,Private Insurance,8,1,1,1
+4958,80.90134609862999,Male,3,5.261522018622879,1,Cardiac Arrhythmia,Coronary Artery Disease,Home,Private Insurance,8,0,0,1
+3034,50.265589486179806,Male,0,1.0,2,Heart Failure,Asthma,Long-term Care,Private Insurance,6,1,1,1
+7685,79.91527279723135,Male,2,6.574226634811701,0,Diabetes Complications,Atrial Fibrillation,Rehabilitation,Other,9,1,1,1
+1598,95.0,Male,1,2.447247710627371,5,Heart Failure,None,Home,Private Insurance,6,1,1,1
+9920,66.43193062037444,Male,0,1.0,1,Cardiac Arrhythmia,Hypertension,Transfer to Another Hospital,Self-pay,7,0,0,1
+3598,80.1070000470974,Female,2,1.0,2,Kidney Disease,None,Home,Medicaid,12,0,1,1
+9039,76.61034161106579,Female,4,2.2792602511842164,2,Cardiac Arrhythmia,Diabetes,Home,Private Insurance,14,1,1,1
+8002,57.445246094366055,Male,3,1.0,1,Cardiac Arrhythmia,None,Home,Private Insurance,5,0,0,0
+591,66.07349355829089,Male,2,10.249558322258993,1,COPD Exacerbation,Chronic Kidney Disease,Long-term Care,Private Insurance,6,0,0,1
+648,64.18557700223282,Male,1,4.645880950484818,2,Heart Failure,Chronic Kidney Disease,Home,Private Insurance,4,1,0,1
+9103,75.99768976133836,Male,1,5.761992696466929,2,Pneumonia,Depression,Home,Private Insurance,5,1,1,1
+8016,85.17281046771042,Female,2,14.620527222764363,2,Diabetes Complications,Hypertension,Home,Medicare,5,1,1,0
+3772,57.536437424221894,Male,1,7.280463362491658,3,COPD Exacerbation,Hypertension,Home,Private Insurance,5,1,1,1
+9040,64.8877880488888,Male,2,5.158043374619582,3,Pneumonia,Diabetes,Skilled Nursing Facility,Private Insurance,4,1,0,1
+5083,66.26700179584921,Female,1,6.839138456868419,3,Kidney Disease,Diabetes,Skilled Nursing Facility,Medicaid,4,1,1,1
+7883,84.2837335154252,Female,2,5.513572166180634,2,Diabetes Complications,Diabetes,Home,Medicare,8,0,1,1
+9363,64.56240951160159,Male,2,1.138743291706888,3,Cardiac Arrhythmia,Chronic Kidney Disease,Skilled Nursing Facility,Medicaid,5,0,0,1
+4211,61.15488982441262,Male,1,7.519760143132046,2,Pneumonia,Atrial Fibrillation,Home,Private Insurance,3,1,0,0
+8835,75.59758195320879,Female,0,3.175704829137813,3,Sepsis,Diabetes,Home,Private Insurance,6,1,1,1
+8700,47.29309272151877,Female,1,6.649821715338451,5,Pneumonia,Diabetes,Home,Medicare,8,1,1,1
+1796,53.72046002391772,Male,2,2.428090585647849,2,Pneumonia,Coronary Artery Disease,Home,Private Insurance,8,1,1,1
+2587,45.21129208101849,Female,4,14.60019883151108,1,Fracture,Chronic Kidney Disease,Home,Self-pay,3,1,1,0
+8356,79.33555956670801,Male,1,3.6799337430138084,1,Pneumonia,Diabetes,Home,Other,5,0,0,0
+2317,77.58410750704418,Female,1,3.514520614278105,2,Cardiac Arrhythmia,Coronary Artery Disease,Home,Medicare,6,1,0,1
+4186,70.39213696320688,Female,1,2.204821975106393,3,Heart Failure,Hypertension,Home,Private Insurance,6,1,0,1
+8828,70.03770897080103,Female,1,8.366155062136238,1,Cardiac Arrhythmia,Hypertension,Home,Medicare,5,0,0,1
+7073,44.41881219095579,Male,1,2.9123368145235355,2,Cardiac Arrhythmia,Chronic Kidney Disease,Transfer to Another Hospital,Medicare,5,1,1,0
+5235,69.61748558770827,Female,1,1.71839491548745,2,Pneumonia,Diabetes,Rehabilitation,Medicare,3,0,0,1
+8744,78.27263874201738,Male,0,20.261941590322383,3,Sepsis,Atrial Fibrillation,Home,Medicare,2,1,1,1
+8671,81.81404768609369,Male,1,1.563227972851931,0,Heart Failure,Diabetes,Home,Medicare,10,0,0,1
+4769,80.44119651432989,Male,2,1.8407852840962013,1,Kidney Disease,Diabetes,Skilled Nursing Facility,Self-pay,5,1,0,0
+9973,77.67909945563143,Male,1,9.048978071787058,1,Pneumonia,None,Skilled Nursing Facility,Medicare,7,1,1,0
+7145,69.64590168704004,Female,4,6.261331098004593,1,Diabetes Complications,Osteoarthritis,Transfer to Another Hospital,Medicare,2,1,1,0
+2914,76.36882774885429,Male,3,1.0,2,Kidney Disease,None,Home,Medicare,7,1,0,1
+9872,46.58257150914512,Male,2,1.0795420360272647,1,Stroke,None,Home,Medicaid,6,0,1,0
+9894,61.753719325424434,Female,1,1.096050027541471,3,Heart Failure,Diabetes,Skilled Nursing Facility,Medicare,2,0,1,1
+2076,60.25890715959425,Male,4,3.7723264733911233,4,Heart Failure,Atrial Fibrillation,Home,Medicaid,4,0,0,0
+4303,50.38817230675448,Male,2,4.182483409840013,1,Pneumonia,Coronary Artery Disease,Home,Medicare,7,1,1,0
+5823,48.27766718971379,Female,3,30.0,2,Kidney Disease,Coronary Artery Disease,Transfer to Another Hospital,Medicare,3,1,1,0
+2150,40.35216783268749,Male,1,1.0,1,Cardiac Arrhythmia,Osteoarthritis,Home,Medicaid,7,0,0,0
+145,68.89824191372635,Male,2,29.415313947874232,1,Cardiac Arrhythmia,Diabetes,Skilled Nursing Facility,Private Insurance,3,1,0,1
+4964,69.6357116454898,Female,2,18.4456093713564,3,Kidney Disease,Chronic Kidney Disease,Home,Medicare,8,1,0,0
+8160,53.57088142797374,Male,3,1.0,3,Cardiac Arrhythmia,None,Skilled Nursing Facility,Medicare,10,1,1,1
+9031,64.81963956630217,Male,2,2.4313029267384434,5,Diabetes Complications,Hypertension,Skilled Nursing Facility,Self-pay,3,1,0,1
+4776,76.73944739474777,Male,0,3.3758077092813537,3,Sepsis,None,Home,Private Insurance,4,1,1,1
+8934,50.20011458413834,Female,4,1.0,3,Sepsis,Diabetes,Home,Private Insurance,3,0,0,1
+7750,85.87881331519878,Female,0,16.315838106689394,2,COPD Exacerbation,Diabetes,Home,Private Insurance,1,0,0,0
+9829,72.83781149663585,Female,1,1.0,1,Pneumonia,Coronary Artery Disease,Home,Medicaid,8,0,1,1
+9215,55.74071439681669,Female,1,14.540569092986706,1,Cardiac Arrhythmia,Hypertension,Home,Private Insurance,8,1,0,1
+6061,65.73992248692265,Male,2,1.6766417554329183,1,Heart Failure,Atrial Fibrillation,Home,Medicare,2,0,0,1
+9476,65.47432960865372,Female,4,9.179574747549214,3,COPD Exacerbation,None,Home,Private Insurance,4,1,1,1
+6410,67.72984823934196,Male,2,6.59563189070308,2,Heart Failure,Depression,Long-term Care,Medicare,5,1,1,1
+3318,50.26544629434028,Male,2,1.0,2,Sepsis,Diabetes,Home,Medicaid,4,0,0,1
+7465,95.0,Female,0,3.255430870033322,4,COPD Exacerbation,Anemia,Rehabilitation,Private Insurance,10,0,1,0
+3062,60.007093934262336,Male,2,1.0,2,COPD Exacerbation,Anemia,Transfer to Another Hospital,Private Insurance,9,1,1,0
+1356,26.13436561782635,Male,4,2.51152898908664,1,Pneumonia,Coronary Artery Disease,Home,Private Insurance,6,1,0,1
+4515,62.331231862934025,Male,1,6.689066547069457,6,Sepsis,Chronic Kidney Disease,Home,Private Insurance,2,1,1,1
+5506,77.6267116217602,Male,3,5.690530312146005,2,Heart Failure,Anemia,Home,Medicare,4,0,1,1
+5251,50.51326050704061,Male,1,1.0,4,Stroke,Hypertension,Home,Private Insurance,3,1,1,1
+4512,80.86721271231194,Female,0,5.884587603144091,0,Kidney Disease,Diabetes,Rehabilitation,Medicare,4,0,1,0
+1731,61.64801026442222,Female,3,1.874074069674601,2,COPD Exacerbation,Coronary Artery Disease,Home,Medicare,5,0,0,1
+1759,89.18417386982968,Female,2,2.343330088025011,3,Stroke,Atrial Fibrillation,Rehabilitation,Medicare,10,0,1,1
+6651,68.85880131667253,Female,1,8.165009400775903,2,COPD Exacerbation,Coronary Artery Disease,Rehabilitation,Medicare,4,0,1,0
+6647,73.29357842899222,Male,1,1.0,3,Diabetes Complications,Anemia,Home,Private Insurance,7,0,1,1
+9861,74.0810675714412,Female,2,2.593784604490979,2,Sepsis,Coronary Artery Disease,Rehabilitation,Medicare,5,1,1,1
+4140,65.06344788491228,Female,0,1.0,0,Heart Failure,Chronic Kidney Disease,Home,Medicare,5,1,1,1
+9394,64.53107878768631,Male,1,9.813265943293487,2,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Medicare,3,1,1,1
+5124,63.955498200498376,Male,3,4.417474743458528,4,Diabetes Complications,Hypertension,Home,Medicaid,9,1,1,0
+1,72.45071229516849,Male,0,5.909370565538634,3,Sepsis,Anemia,Home,Medicare,8,0,0,1
+1865,84.56510364317229,Male,4,2.565137612220711,2,COPD Exacerbation,Hypertension,Home,Medicare,9,0,1,1
+544,86.6235293098685,Male,4,1.0,2,Pneumonia,Depression,Home,Medicaid,4,1,1,1
+350,61.798292724322295,Female,4,3.549852797617792,2,Pneumonia,Chronic Kidney Disease,Hospice,Medicaid,5,1,0,1
+6907,47.53924051391262,Female,1,1.2239369631611434,5,COPD Exacerbation,Chronic Kidney Disease,Home,Medicaid,3,1,0,1
+9766,60.47400419062046,Male,2,11.740380305965271,1,Fracture,Depression,Home,Other,7,0,1,0
+2524,60.297054707414034,Male,1,1.0,1,COPD Exacerbation,Atrial Fibrillation,Skilled Nursing Facility,Private Insurance,2,1,1,1
+3465,67.62930168400885,Female,1,1.905349952290227,4,Heart Failure,Hypertension,Rehabilitation,Private Insurance,5,1,1,1
+458,49.471365163709386,Male,0,2.055323708667679,2,Heart Failure,Coronary Artery Disease,Skilled Nursing Facility,Private Insurance,2,1,1,1
+3024,82.30851101383621,Female,1,11.098809943336974,1,COPD Exacerbation,Diabetes,Skilled Nursing Facility,Medicaid,7,0,1,0
+7262,65.17820651776688,Female,1,3.3852436454641426,3,Pneumonia,Hypertension,Home,Medicaid,9,0,0,0
+9516,44.79821506826848,Female,1,1.5228761876624084,0,Stroke,Chronic Kidney Disease,Home,Medicare,3,1,1,1
+7873,95.0,Female,0,6.507165707862505,4,Heart Failure,Chronic Kidney Disease,Home,Medicaid,7,1,1,1
+6626,34.25728225717512,Female,1,1.0,5,Diabetes Complications,Chronic Kidney Disease,Skilled Nursing Facility,Medicare,5,1,1,0
+2535,58.73949779592373,Male,3,1.0,1,Cardiac Arrhythmia,None,Home,Medicare,5,0,1,0
+132,66.0284446220904,Male,1,4.583045751044162,1,Gastrointestinal Bleeding,Hypertension,Rehabilitation,Self-pay,10,0,0,1
+3705,62.894374116419954,Male,2,3.409060182856178,1,Heart Failure,Asthma,Home,Medicaid,4,1,1,1
+1373,44.421482856029655,Male,0,5.145342425890195,2,Fracture,Hypertension,Home,Private Insurance,7,1,1,1
+6201,56.71608121831087,Male,2,4.170371575694341,2,Gastrointestinal Bleeding,Anemia,Home,Private Insurance,8,1,1,1
+4857,78.06119966882605,Male,3,1.6448417857764641,1,Pneumonia,None,Skilled Nursing Facility,Medicaid,6,1,0,1
+4713,71.1445417802599,Female,0,6.642584264585399,0,Heart Failure,None,Home,Medicaid,3,0,1,1
+5545,59.521385337652305,Male,0,10.897772076360788,2,Cardiac Arrhythmia,Atrial Fibrillation,Long-term Care,Medicare,12,1,0,1
+1414,95.0,Female,1,2.6288587754520876,1,Cardiac Arrhythmia,Diabetes,Rehabilitation,Private Insurance,5,1,0,0
+4114,42.043078853849345,Male,2,1.0,4,COPD Exacerbation,Coronary Artery Disease,Home,Private Insurance,1,0,1,1
+656,65.88827651021732,Male,0,3.8150523061488673,1,Sepsis,None,Home,Private Insurance,6,1,1,1
+8138,74.06161183158567,Male,1,3.559747047818301,1,Gastrointestinal Bleeding,Chronic Kidney Disease,Home,Private Insurance,6,1,0,1
+4099,63.01745966533442,Female,1,1.0,1,Stroke,Diabetes,Home,Medicare,6,0,0,1
+593,72.18469738619588,Female,3,1.0,1,Stroke,Diabetes,Home,Private Insurance,3,1,1,1
+8709,86.22260994238331,Male,2,1.3196910211501078,2,Fracture,Atrial Fibrillation,Home,Medicare,4,1,1,1
+3124,59.629559303795205,Male,1,8.593874677737249,1,Heart Failure,Diabetes,Home,Private Insurance,7,1,1,1
+3048,59.95617891978392,Female,0,5.876498856333754,0,Cardiac Arrhythmia,Diabetes,Home,Medicare,4,1,1,0
+3888,62.56814036780212,Male,2,10.373915141723053,2,Cardiac Arrhythmia,Diabetes,Home,Private Insurance,7,1,1,0
+5736,60.783117726678704,Female,1,6.50243367147953,0,Pneumonia,None,Home,Private Insurance,4,0,0,1
+2185,31.822071330057398,Female,0,1.0,2,Heart Failure,None,Home,Private Insurance,6,1,1,0
+2146,87.34795157903123,Male,2,1.426191195170783,1,Kidney Disease,Hypertension,Home,Private Insurance,5,1,0,1
+7048,63.60688247910421,Male,3,2.4220790956507643,0,Gastrointestinal Bleeding,Anemia,Home,Private Insurance,4,1,1,1
+3106,70.42125975909654,Female,1,5.22759876813062,0,Cardiac Arrhythmia,Asthma,Skilled Nursing Facility,Medicare,9,1,1,1
+9234,63.01093882639255,Male,5,6.740819876448102,1,Heart Failure,Depression,Home,Medicaid,8,1,0,0
+9097,46.05702869407733,Female,6,3.566467736455445,0,Diabetes Complications,Hypertension,Home,Medicare,7,1,1,0
+2770,62.05300124857854,Male,4,1.3066020294878875,2,Gastrointestinal Bleeding,Diabetes,Home,Private Insurance,8,0,1,1
+5222,65.2017554692894,Female,4,9.698946619205515,1,Gastrointestinal Bleeding,Diabetes,Home,Medicare,6,1,0,1
+5834,77.30830254331846,Male,0,1.0,2,Stroke,Hypertension,Skilled Nursing Facility,Private Insurance,5,1,1,1
+1733,64.708705911684,Male,1,8.256269667818849,0,Stroke,Atrial Fibrillation,Rehabilitation,Medicaid,5,0,1,1
+266,46.28325227052726,Male,1,4.40186010737524,2,COPD Exacerbation,Chronic Kidney Disease,Home,Private Insurance,9,1,0,1
+5145,78.61943470440573,Male,2,2.370324951560723,3,Heart Failure,Coronary Artery Disease,Home,Private Insurance,7,0,0,1
+8268,48.98416134442183,Male,2,1.0,1,Diabetes Complications,None,Skilled Nursing Facility,Private Insurance,3,0,0,1
+3938,45.00833903780526,Female,1,7.7622807135099094,2,Stroke,Asthma,Rehabilitation,Medicare,4,1,1,1
+762,66.83014721968043,Male,0,2.8820653697880316,1,Gastrointestinal Bleeding,Coronary Artery Disease,Rehabilitation,Other,11,1,0,0
+7221,81.60065636430976,Female,2,2.1222921485967534,0,Sepsis,Diabetes,Home,Medicaid,6,1,1,1
+8440,72.65901035615471,Female,1,1.8261439003195874,0,Kidney Disease,Anemia,Skilled Nursing Facility,Medicare,8,1,1,1
+3258,54.316688545264235,Female,2,20.638584672309605,2,Pneumonia,Asthma,Home,Private Insurance,9,1,1,0
+4339,34.04895271280818,Male,1,9.133934357649196,3,Heart Failure,Anemia,Home,Medicare,7,1,0,1
+4363,69.1490114826677,Female,0,1.014619034201034,2,Stroke,Diabetes,Rehabilitation,Medicare,1,1,1,0
+317,75.22929456942445,Male,3,1.0,4,Cardiac Arrhythmia,Diabetes,Home,Private Insurance,6,1,0,1
+8070,59.56251495676897,Male,1,1.4914764248120715,2,Diabetes Complications,Hypertension,Home,Private Insurance,9,1,0,0
+1852,91.62966338914268,Male,1,5.648544063017052,2,Pneumonia,Osteoarthritis,Home,Self-pay,5,1,0,1
+2485,56.7566429613713,Female,0,1.9311905772525797,1,Sepsis,Chronic Kidney Disease,Transfer to Another Hospital,Private Insurance,9,1,0,1
+9874,85.86250322264965,Male,0,3.592679033643065,0,Pneumonia,Chronic Kidney Disease,Skilled Nursing Facility,Medicare,9,0,0,1
+9575,71.07553078783569,Female,1,6.17351260187596,1,Heart Failure,Diabetes,Skilled Nursing Facility,Private Insurance,5,0,0,1
+1079,87.51139685951466,Female,3,1.203906845147343,2,Pneumonia,Diabetes,Home,Medicare,7,0,1,1
+8359,56.53565220921472,Male,2,4.017335789538063,4,Heart Failure,Coronary Artery Disease,Skilled Nursing Facility,Medicare,7,0,0,1
+7334,85.93151123298777,Male,2,4.160373600199621,2,Sepsis,Hypertension,Home,Private Insurance,2,0,0,1
+1072,72.15561240834683,Female,3,4.369124084073952,0,Diabetes Complications,Hypertension,Rehabilitation,Medicaid,3,0,0,1
+104,52.96584096167572,Female,2,3.4541746717742514,1,COPD Exacerbation,Hypertension,Home,Private Insurance,6,1,0,1
+5749,64.73157534487476,Male,3,3.4253017767321285,2,Cardiac Arrhythmia,Diabetes,Home,Private Insurance,7,0,1,1
+1419,87.92702639618797,Female,1,4.213737640456453,2,Cardiac Arrhythmia,Hypertension,Home,Self-pay,7,0,1,1
+1659,49.90186152080538,Male,2,4.209487198893892,3,COPD Exacerbation,Chronic Kidney Disease,Rehabilitation,Medicare,2,1,1,1
+5285,89.28181459491302,Male,2,12.021528591158944,2,Cardiac Arrhythmia,Atrial Fibrillation,Hospice,Private Insurance,3,0,0,1
+1150,52.295579775225086,Female,1,6.071786854920161,3,Gastrointestinal Bleeding,Chronic Kidney Disease,Skilled Nursing Facility,Medicare,8,0,0,0
+7151,75.29851620129764,Male,5,7.4363054951962795,1,Stroke,Chronic Kidney Disease,Home,Self-pay,10,1,0,1
+1569,41.56181214670186,Female,5,3.6390435361881095,1,COPD Exacerbation,Diabetes,Home,Medicaid,10,1,1,1
+1088,68.5818373853977,Female,1,2.963495783360991,3,Pneumonia,Diabetes,Long-term Care,Private Insurance,4,1,1,1
+6086,60.004435714193576,Male,4,1.0,0,Pneumonia,Hypertension,Home,Medicare,4,1,1,1
+8675,59.86542734826276,Female,3,1.4397846392442515,0,Sepsis,Coronary Artery Disease,Long-term Care,Medicare,7,0,1,0
+8342,64.75918941127121,Male,0,5.937260637084769,0,COPD Exacerbation,None,Home,Private Insurance,3,1,0,0
+7812,62.32965064904242,Male,2,3.2160171492501166,1,Sepsis,Coronary Artery Disease,Home,Medicaid,6,1,0,1
+6085,63.57332528448851,Male,2,18.31977739335807,2,COPD Exacerbation,Asthma,Home,Private Insurance,6,0,1,0
+8774,74.85393599513132,Male,0,7.402990709976032,2,Kidney Disease,Diabetes,Home,Medicare,4,1,0,1
+8758,69.41123058189821,Female,3,14.975753537852217,2,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Medicaid,7,0,1,0
+1693,78.06945946185866,Female,3,2.7777488863295674,3,Stroke,Depression,Home,Medicaid,5,1,1,1
+4735,69.36421046509228,Male,2,20.512246846995726,2,Pneumonia,Chronic Kidney Disease,Home,Medicare,9,0,0,1
+3388,66.17214594454471,Female,1,4.703338410727576,4,Kidney Disease,Hypertension,Home,Medicare,7,1,1,1
+3647,68.87991721783082,Male,1,5.954832490575866,1,Kidney Disease,None,Hospice,Self-pay,3,0,1,1
+1684,69.86538922582405,Male,3,7.8671257600102775,3,Heart Failure,Asthma,Home,Private Insurance,6,1,1,1
+9,57.95788421097572,Male,0,1.9651178632768451,3,Kidney Disease,Hypertension,Skilled Nursing Facility,Private Insurance,7,1,0,1
+6063,59.52078712694173,Female,0,4.6085785506247685,4,Pneumonia,Hypertension,Home,Medicare,9,1,0,0
+6517,90.38519858694806,Female,1,5.240929473219614,2,COPD Exacerbation,Diabetes,Home,Medicare,8,1,1,1
+4124,68.11405027100939,Male,4,10.378203296613313,3,Fracture,Hypertension,Home,Private Insurance,6,1,1,1
+8730,61.50187252690409,Male,1,9.89413265338397,4,Cardiac Arrhythmia,Diabetes,Home,Medicare,3,1,1,0
+6046,58.75342350127962,Female,0,1.0,2,Pneumonia,Atrial Fibrillation,Home,Medicare,4,1,0,1
+568,49.87870533623894,Female,3,1.0,3,Diabetes Complications,Hypertension,Rehabilitation,Private Insurance,6,0,1,0
+9162,63.46990579809108,Male,2,1.0,1,Stroke,Chronic Kidney Disease,Long-term Care,Private Insurance,3,1,1,0
+1804,42.294284110807595,Female,0,3.17371659917161,1,Gastrointestinal Bleeding,Anemia,Rehabilitation,Medicare,3,1,1,0
+8502,58.2253836623458,Female,0,7.404030729570216,1,Kidney Disease,Chronic Kidney Disease,Rehabilitation,Private Insurance,5,1,0,1
+4901,59.121848519197,Female,4,4.736661102399311,4,Pneumonia,Anemia,Skilled Nursing Facility,Private Insurance,3,1,1,1
+1600,54.07995588156299,Male,1,1.0,3,Diabetes Complications,Chronic Kidney Disease,Home,Medicare,8,1,0,0
+7932,85.18902511757473,Female,1,1.8275061910758938,4,Heart Failure,None,Home,Medicaid,9,1,1,1
+9548,76.19035929474225,Female,3,4.56057572657265,2,Pneumonia,Hypertension,Rehabilitation,Medicaid,4,1,1,1
+2824,43.922152297946376,Male,3,5.0546628754573675,2,Sepsis,Diabetes,Home,Private Insurance,3,1,0,1
+5468,68.74126531527563,Female,0,1.0,3,Gastrointestinal Bleeding,Anemia,Home,Private Insurance,7,1,1,1
+3530,49.230351325409835,Male,1,1.5861394119793797,1,Pneumonia,Chronic Kidney Disease,Home,Self-pay,6,1,1,1
+8684,77.46816654799633,Female,1,1.0375230802952216,1,Cardiac Arrhythmia,None,Home,Medicaid,5,0,1,1
+1156,80.1472563401395,Male,2,3.653557288390095,6,Sepsis,Diabetes,Skilled Nursing Facility,Medicaid,3,1,0,0
+6548,52.73162236792242,Male,1,26.71094285424971,1,Diabetes Complications,Diabetes,Rehabilitation,Medicare,6,0,1,1
+9089,63.03332991979276,Female,0,3.100618784328661,3,Stroke,Hypertension,Home,Private Insurance,7,1,1,1
+7621,52.965922490982194,Male,1,1.0,0,Heart Failure,Coronary Artery Disease,Long-term Care,Medicare,5,0,1,1
+8297,94.61118031617536,Female,3,1.0,3,Pneumonia,Hypertension,Skilled Nursing Facility,Private Insurance,4,0,1,0
+4541,49.39709420276153,Female,0,1.2923014734345009,5,Kidney Disease,Diabetes,Rehabilitation,Medicare,4,1,0,1
+9135,42.152413037392286,Male,5,4.16767716909833,2,Heart Failure,Atrial Fibrillation,Skilled Nursing Facility,Medicare,2,1,0,1
+6483,51.709396295324346,Female,1,1.0,1,Pneumonia,Chronic Kidney Disease,Home,Medicare,7,1,1,0
+5827,63.364648700548045,Female,1,1.5847812705562812,1,Stroke,Diabetes,Skilled Nursing Facility,Private Insurance,3,0,0,1
+1191,66.5806325921894,Female,2,1.0,1,Heart Failure,Osteoarthritis,Rehabilitation,Medicaid,11,1,1,1
+7445,38.29061490638766,Female,1,1.4685482855355003,3,Pneumonia,Asthma,Skilled Nursing Facility,Medicare,4,1,1,1
+8521,61.49589558525702,Male,1,5.947996352916288,3,COPD Exacerbation,Asthma,Skilled Nursing Facility,Private Insurance,8,1,0,0
+961,74.64084139801317,Female,2,2.974737709702504,3,Gastrointestinal Bleeding,None,Home,Private Insurance,4,1,1,0
+7455,49.16015282109735,Female,1,6.627069999804556,2,Stroke,Hypertension,Home,Private Insurance,5,1,1,1
+37,68.13295392507133,Male,0,5.653475674517554,3,Pneumonia,Osteoarthritis,Home,Medicare,7,1,1,1
+7517,91.74358400097717,Female,2,3.4086590339044207,4,Pneumonia,Diabetes,Home,Private Insurance,4,1,1,1
+7645,79.17967656853797,Male,3,2.7780490604123775,1,Fracture,Asthma,Rehabilitation,Private Insurance,4,0,0,1
+4439,59.89101939635208,Female,1,1.0,1,Gastrointestinal Bleeding,Hypertension,Skilled Nursing Facility,Private Insurance,6,1,1,0
+6162,78.07286579131902,Female,1,14.636901229357917,3,Heart Failure,Depression,Long-term Care,Other,5,1,1,1
+7745,70.78566260797179,Female,0,1.0,2,Cardiac Arrhythmia,Hypertension,Home,Medicare,4,1,0,0
+9588,73.71499309942539,Male,0,1.375971022026017,0,Sepsis,Diabetes,Home,Private Insurance,3,0,1,1
+8120,65.15818567611538,Female,1,4.960850442568668,1,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Other,6,1,1,1
+6968,63.83758550160518,Female,0,8.646214416966767,2,Sepsis,Diabetes,Home,Medicaid,2,1,1,1
+5719,73.33912177468763,Female,1,25.907178161274118,4,Gastrointestinal Bleeding,Chronic Kidney Disease,Home,Medicare,6,1,1,1
+578,76.5629779083045,Female,2,1.0,1,Pneumonia,Osteoarthritis,Home,Medicare,8,1,0,1
+9834,59.69211555769844,Male,1,30.0,2,Diabetes Complications,Diabetes,Home,Private Insurance,6,1,0,1
+4103,85.26609338619708,Female,1,10.379085181844076,3,Diabetes Complications,Coronary Artery Disease,Rehabilitation,Private Insurance,10,1,1,1
+7647,36.90491253604069,Male,1,3.641231997222612,2,Pneumonia,Anemia,Rehabilitation,Medicare,9,0,1,1
+4152,81.91670375950848,Female,2,2.8916730533987334,2,Heart Failure,Hypertension,Home,Medicare,3,1,1,0
+3131,63.661487686678264,Male,0,1.9698967888484726,1,Pneumonia,Depression,Home,Private Insurance,6,1,0,0
+4891,52.66885982258109,Female,1,5.534248791200237,2,Diabetes Complications,Osteoarthritis,Home,Medicaid,7,1,0,1
+9976,56.87340145982597,Male,0,4.310144738657723,0,Kidney Disease,Chronic Kidney Disease,Home,Private Insurance,5,1,1,1
+7472,60.410683527026116,Male,0,11.065614886766655,2,COPD Exacerbation,None,Skilled Nursing Facility,Medicare,2,0,0,1
+1834,69.30686247802737,Female,2,17.71078761569242,1,Pneumonia,None,Home,Medicaid,5,1,0,1
+9149,57.260285159763804,Male,2,17.33896261826738,1,Gastrointestinal Bleeding,Hypertension,Home,Private Insurance,4,1,1,0
+4892,46.710733002167096,Female,1,1.633238351275206,0,COPD Exacerbation,Hypertension,Home,Medicaid,5,1,0,1
+2288,61.22691670933256,Female,3,12.529703246723598,2,Diabetes Complications,Hypertension,Home,Medicare,7,0,0,1
+1331,87.96126248515546,Male,2,1.0,3,Stroke,Hypertension,Home,Medicare,12,0,0,0
+2772,53.80132480189641,Male,4,2.3188638227161045,1,Heart Failure,Hypertension,Skilled Nursing Facility,Private Insurance,4,1,1,0
+3687,95.0,Female,1,1.947138736585722,2,Cardiac Arrhythmia,Chronic Kidney Disease,Rehabilitation,Medicaid,6,0,1,0
+8284,20.852876517924003,Female,1,1.0,1,Kidney Disease,Depression,Home,Medicare,8,0,1,1
+5929,82.71484857958508,Male,2,2.809151197755125,1,Gastrointestinal Bleeding,Diabetes,Home,Private Insurance,7,1,1,1
+638,66.09976950782605,Female,0,1.0,1,Diabetes Complications,Diabetes,Home,Private Insurance,10,1,1,1
+48,80.85683339328374,Male,3,4.455932968371227,0,Heart Failure,Diabetes,Home,Medicare,5,1,0,1
+2603,55.46956416761556,Male,0,4.597064976546207,3,Sepsis,Depression,Skilled Nursing Facility,Medicare,7,1,1,1
+1966,66.34371021882873,Female,1,6.171505361790601,2,Diabetes Complications,Chronic Kidney Disease,Home,Medicaid,8,1,0,0
+2169,61.48970211339528,Male,1,1.6876448908475816,2,Cardiac Arrhythmia,Diabetes,Home,Medicare,9,0,1,1
+5050,62.19981556529832,Male,2,5.334655667705243,0,Pneumonia,Chronic Kidney Disease,Rehabilitation,Medicare,11,1,0,1
+3335,85.9939196771869,Male,2,7.008374977184177,1,Sepsis,Hypertension,Rehabilitation,Medicaid,10,1,0,1
+3020,73.27611199866381,Male,2,2.6386659710975984,1,Diabetes Complications,Chronic Kidney Disease,Home,Medicare,4,0,0,1
+8765,64.0349352893125,Female,1,16.80507466400878,3,Heart Failure,Diabetes,Home,Private Insurance,8,1,1,1
+9177,83.86419668864977,Female,1,3.8815187071230755,3,Gastrointestinal Bleeding,Anemia,Home,Private Insurance,8,0,1,0
+1361,64.77035226240507,Male,1,1.2115855512469138,3,Pneumonia,Diabetes,Hospice,Medicaid,7,0,1,0
+5799,72.65186541875113,Female,6,1.1340523303516983,4,Cardiac Arrhythmia,Coronary Artery Disease,Home,Medicare,7,1,1,1
+9401,75.72854875836849,Female,2,5.3322752503772675,2,Sepsis,Diabetes,Home,Private Insurance,5,1,1,1
+3252,69.47237698985788,Female,1,1.0,2,Heart Failure,Diabetes,Skilled Nursing Facility,Private Insurance,1,1,0,1
+6301,61.67600458422441,Female,1,1.4933130836415778,2,Cardiac Arrhythmia,Atrial Fibrillation,Home,Private Insurance,5,0,1,0
+2252,87.66732395371021,Female,2,1.0,3,Cardiac Arrhythmia,Hypertension,Home,Medicaid,5,0,1,1
+6028,42.40198954714401,Male,1,5.972013889688395,2,Diabetes Complications,None,Rehabilitation,Private Insurance,7,1,1,0
+1176,60.78987384699839,Male,4,1.0,1,Stroke,Chronic Kidney Disease,Home,Medicare,7,0,0,1
+8800,82.81570076207683,Male,0,1.0,0,Pneumonia,None,Rehabilitation,Medicare,3,1,0,0
+3280,73.31086656673861,Female,2,1.140575926888361,0,Diabetes Complications,Hypertension,Home,Medicaid,8,1,1,1
+2974,94.80913998846212,Male,1,1.6810185256271124,2,COPD Exacerbation,Hypertension,Rehabilitation,Medicare,10,1,0,1
+3397,72.58383862753811,Male,1,2.755585275861007,1,Sepsis,Chronic Kidney Disease,Skilled Nursing Facility,Medicare,7,0,1,1
+6940,45.48336100412982,Male,2,10.075126286556078,3,COPD Exacerbation,Diabetes,Home,Private Insurance,6,0,1,1
+966,86.6017582317421,Female,1,1.197705160169133,1,Cardiac Arrhythmia,Diabetes,Skilled Nursing Facility,Medicare,3,0,1,1
+8575,62.826998672808585,Male,3,10.006095694490897,0,Heart Failure,Atrial Fibrillation,Skilled Nursing Facility,Medicare,6,1,0,1
+743,55.62772133456482,Male,1,1.9945586730504048,1,Gastrointestinal Bleeding,Hypertension,Home,Private Insurance,7,1,1,0
+7515,47.34160373823184,Female,1,10.85121744408374,2,Gastrointestinal Bleeding,Diabetes,Skilled Nursing Facility,Medicare,5,1,0,1
+3315,59.57805849959021,Female,4,6.095453052483965,0,Gastrointestinal Bleeding,Depression,Home,Private Insurance,7,1,1,0
+4899,75.06366872415313,Female,2,1.0,3,Cardiac Arrhythmia,Diabetes,Home,Private Insurance,4,1,0,1
+9341,50.981091576522935,Female,0,4.280109790806024,1,Stroke,Diabetes,Transfer to Another Hospital,Private Insurance,5,0,1,1
+4673,72.20390752108888,Female,0,1.0,4,Pneumonia,Depression,Home,Private Insurance,6,1,1,1
+8619,75.40559168804278,Female,1,1.0,1,Gastrointestinal Bleeding,Asthma,Skilled Nursing Facility,Medicaid,3,1,1,0
+1218,69.18491243335703,Female,1,1.9972625130720991,1,Heart Failure,Diabetes,Home,Private Insurance,7,0,1,0
+4398,50.53699892865133,Female,0,1.0,3,Cardiac Arrhythmia,Hypertension,Long-term Care,Private Insurance,7,1,1,0
+6081,88.22958942536054,Male,1,1.0,0,Gastrointestinal Bleeding,Diabetes,Rehabilitation,Medicaid,7,0,1,1
+2615,73.98191584342865,Female,1,1.0,3,Heart Failure,Hypertension,Skilled Nursing Facility,Medicaid,8,0,1,1
+2621,75.56759809737085,Female,0,4.182043128147121,1,Pneumonia,Hypertension,Home,Medicare,8,1,0,1
+8715,81.61581643973673,Male,3,12.801792022272059,0,Pneumonia,None,Home,Medicare,9,0,1,1
+7283,94.50375443762381,Female,2,2.320827185303623,2,Sepsis,Chronic Kidney Disease,Long-term Care,Medicare,7,1,0,1
+3380,54.0759169639008,Male,2,2.7544714218451922,2,Pneumonia,Coronary Artery Disease,Home,Medicaid,6,1,1,0
+7302,57.275919403500914,Female,1,3.35789362409239,2,Diabetes Complications,None,Home,Private Insurance,7,0,1,1
+9858,59.22811964593894,Male,1,1.2781983435632762,0,Kidney Disease,Asthma,Home,Medicaid,9,1,1,1
+5606,68.30875306606042,Female,2,6.841774697165583,4,Sepsis,None,Home,Medicare,9,0,1,1
+9814,81.81028559633893,Male,5,15.367807241435273,4,Pneumonia,Chronic Kidney Disease,Home,Medicare,4,1,0,1
+5787,63.3954279521228,Female,2,1.0,4,Heart Failure,Anemia,Home,Private Insurance,7,0,0,0
+8519,55.48587924774029,Female,1,5.4522842836740555,5,Heart Failure,Coronary Artery Disease,Long-term Care,Medicare,7,0,1,1
+6851,48.19373121595416,Male,1,4.2423670359286145,2,Kidney Disease,None,Home,Medicare,6,0,1,1
+1517,87.70174614863197,Female,3,3.083353684636827,3,Diabetes Complications,Diabetes,Skilled Nursing Facility,Private Insurance,4,1,1,1
+5099,53.49703942993172,Male,0,1.0,0,Pneumonia,Osteoarthritis,Long-term Care,Medicare,4,1,0,0
+7637,48.5358352658641,Female,1,1.0,3,Cardiac Arrhythmia,Osteoarthritis,Home,Medicare,7,1,0,0
+9086,58.938570322514,Male,2,1.7735241191842697,2,Cardiac Arrhythmia,Depression,Rehabilitation,Medicaid,13,1,0,1
+8024,50.73963959877117,Female,4,2.3686160598572426,2,Heart Failure,Anemia,Long-term Care,Private Insurance,8,1,0,1
+2393,42.552061173648816,Male,3,4.404921894101253,3,Cardiac Arrhythmia,Coronary Artery Disease,Home,Private Insurance,1,0,1,1
+587,58.109586506896335,Male,4,14.337814232533017,3,Gastrointestinal Bleeding,Diabetes,Home,Self-pay,7,1,0,0
+3520,31.747717409689034,Female,1,1.4117955455344158,4,Heart Failure,Hypertension,Home,Medicare,10,0,1,0
+7654,72.24185186090477,Female,1,5.425604336019686,2,Diabetes Complications,Hypertension,Hospice,Medicare,6,0,1,0
+8947,62.01406169360195,Female,0,16.622582282779298,1,Cardiac Arrhythmia,Diabetes,Skilled Nursing Facility,Private Insurance,8,0,0,1
+851,55.65289210362853,Male,2,3.9742025325142984,0,Pneumonia,Anemia,Home,Private Insurance,4,1,1,1
+336,62.79413927746792,Male,2,7.731554218753761,0,Heart Failure,Atrial Fibrillation,Home,Medicare,4,1,0,1
+6635,53.59454538175804,Female,1,1.4151512748222375,2,Kidney Disease,Diabetes,Skilled Nursing Facility,Private Insurance,7,0,0,1
+8973,55.11464260010494,Female,1,4.415449095855267,7,Sepsis,Asthma,Home,Medicare,5,1,1,1
+7494,65.02674561656913,Female,3,9.011744653853743,3,Heart Failure,Hypertension,Rehabilitation,Medicare,10,1,1,1
+2869,73.02226004518866,Male,1,3.407298962911236,0,Cardiac Arrhythmia,Diabetes,Home,Medicaid,6,1,1,1
+4873,46.33186249872916,Female,0,2.0111256151046013,4,Heart Failure,Atrial Fibrillation,Home,Medicaid,9,1,1,1
+3551,57.028181729611774,Female,4,1.0,2,Diabetes Complications,Anemia,Home,Medicaid,6,0,1,1
+3843,79.68334337835168,Female,2,2.3518708766684737,6,Diabetes Complications,Chronic Kidney Disease,Hospice,Private Insurance,5,1,1,0
+7263,70.79879344857788,Male,2,3.847098836263344,1,Stroke,Hypertension,Home,Medicare,10,0,1,1
+5825,56.04657822902043,Female,2,1.541169294949657,3,Diabetes Complications,Hypertension,Home,Medicare,5,1,1,0
+24,43.62877720679815,Female,0,11.412270062833578,3,Heart Failure,Depression,Rehabilitation,Private Insurance,7,1,1,1
+1454,95.0,Male,0,5.807160435533615,3,Heart Failure,Hypertension,Skilled Nursing Facility,Medicare,3,1,1,1
+1685,47.31440313260296,Male,3,3.501866473275021,3,Diabetes Complications,Diabetes,Long-term Care,Medicare,5,1,0,1
+2311,60.189985616642126,Female,1,1.0,1,Pneumonia,Diabetes,Home,Medicare,5,0,1,1
+9064,53.17885619144493,Female,0,5.193752891457076,1,Cardiac Arrhythmia,Asthma,Home,Private Insurance,8,1,1,1
+9407,47.03063056489007,Female,1,1.862771560913126,5,Pneumonia,Diabetes,Home,Medicare,9,1,0,1
+382,56.009110318339665,Female,2,1.8831530301878865,1,COPD Exacerbation,Diabetes,Home,Private Insurance,3,1,1,1
+5815,28.470315023256674,Female,0,1.4832975565796795,4,Gastrointestinal Bleeding,Hypertension,Home,Medicare,8,0,1,0
+5551,50.40853224859999,Male,3,2.8964679749180178,0,Heart Failure,Atrial Fibrillation,Skilled Nursing Facility,Private Insurance,3,1,1,1
+9309,68.30283971307699,Male,4,15.645055028754708,2,Kidney Disease,None,Skilled Nursing Facility,Medicare,5,0,1,1
+1619,58.60463605691685,Male,2,1.0,2,Gastrointestinal Bleeding,Coronary Artery Disease,Rehabilitation,Private Insurance,10,0,0,0
+790,40.08558599726014,Male,0,10.253858870118313,2,Heart Failure,Anemia,Transfer to Another Hospital,Medicare,8,0,1,0
+5984,70.89370265822325,Male,0,1.911011333444488,3,Stroke,Coronary Artery Disease,Home,Medicare,2,0,1,0
+8673,63.98830162167227,Male,2,4.884976654367994,4,Diabetes Complications,Asthma,Skilled Nursing Facility,Private Insurance,10,0,1,1
+4476,72.71093828637164,Female,1,4.14826832711767,0,Stroke,Hypertension,Home,Private Insurance,9,0,1,1
+5607,45.93572418361576,Female,3,1.1665853893901532,2,Fracture,Diabetes,Home,Self-pay,6,0,1,1
+9313,81.17188093692158,Male,5,8.636790273206152,2,Heart Failure,Atrial Fibrillation,Skilled Nursing Facility,Medicare,3,1,0,1
+5649,86.71694627686799,Male,2,7.07183082016318,2,Cardiac Arrhythmia,None,Rehabilitation,Private Insurance,3,1,1,1
+6217,65.18335322622754,Female,2,3.968016556663697,3,Sepsis,Osteoarthritis,Home,Medicaid,4,1,1,1
+2287,76.75085763923893,Female,1,4.183477544320829,4,Pneumonia,Atrial Fibrillation,Home,Private Insurance,6,0,0,0
+9994,42.52046754276182,Female,1,1.672470718239847,2,Pneumonia,Chronic Kidney Disease,Home,Private Insurance,6,0,0,0
+7579,56.5710482921311,Female,2,1.1164925695116223,3,Pneumonia,Chronic Kidney Disease,Skilled Nursing Facility,Private Insurance,6,1,1,1
+1184,41.44249094565234,Female,1,9.348660750675208,2,Diabetes Complications,Coronary Artery Disease,Home,Medicare,6,0,0,1
+6002,55.53603749393315,Female,1,9.506752444658181,0,Gastrointestinal Bleeding,Depression,Home,Medicare,8,1,0,1
+5091,37.68859583296976,Male,3,9.064628241333473,0,Cardiac Arrhythmia,Hypertension,Home,Medicaid,9,1,1,1
+2517,66.28839509439996,Male,2,2.8038545156152272,3,Cardiac Arrhythmia,Atrial Fibrillation,Home,Private Insurance,5,0,0,1
+4123,79.36687421709358,Female,3,3.111752218150982,6,Kidney Disease,Diabetes,Home,Private Insurance,4,0,0,1
+5522,55.07687836227062,Female,1,3.5302460312273407,2,Diabetes Complications,Hypertension,Hospice,Medicare,3,0,1,1
+5628,79.28717235429208,Female,5,6.610171590263402,2,Gastrointestinal Bleeding,Hypertension,Rehabilitation,Medicare,2,0,1,1
+8361,74.8285044277064,Male,2,1.0,2,Kidney Disease,Anemia,Transfer to Another Hospital,Medicare,6,0,0,0
+5873,70.40553073857292,Female,1,3.132824901941327,2,Heart Failure,Chronic Kidney Disease,Home,Medicare,3,1,0,1
+8613,68.28077399212232,Male,1,3.4383096759629845,1,Stroke,Hypertension,Skilled Nursing Facility,Private Insurance,7,0,1,0
+7728,40.762302935497516,Male,2,7.7253912431847125,1,Cardiac Arrhythmia,Diabetes,Home,Medicare,10,1,1,1
+5969,70.06933331217537,Female,1,1.0,0,Heart Failure,Hypertension,Home,Private Insurance,5,0,1,1
+1181,67.69841226730217,Female,1,5.9348104662766685,4,Cardiac Arrhythmia,Hypertension,Home,Private Insurance,9,0,0,1
+8763,47.1867024983744,Female,3,1.934599664677855,0,Fracture,Osteoarthritis,Home,Medicare,6,0,1,1
+8236,76.82437484954005,Female,1,5.537241246466266,1,Diabetes Complications,Anemia,Home,Medicare,3,1,0,1
+2819,70.90695947324377,Female,1,4.0494139223171945,3,Cardiac Arrhythmia,Chronic Kidney Disease,Rehabilitation,Medicare,6,0,1,1
+9965,88.83720952454686,Female,1,2.5240484499280855,0,Gastrointestinal Bleeding,Atrial Fibrillation,Long-term Care,Medicare,9,1,0,1
+8704,74.5728049827286,Female,0,3.380434268597154,3,Stroke,Depression,Rehabilitation,Medicaid,5,1,0,1
+6609,53.19238895019505,Female,0,7.014328576501896,0,Gastrointestinal Bleeding,Asthma,Skilled Nursing Facility,Private Insurance,3,1,1,1
+2821,60.81674908773865,Male,3,2.6028622440470492,1,Heart Failure,Depression,Rehabilitation,Private Insurance,9,1,1,1
+7536,48.86395027337583,Male,0,14.510665635749254,2,Diabetes Complications,Atrial Fibrillation,Home,Self-pay,7,1,1,0
+2261,71.55107827600264,Male,2,1.0,3,Kidney Disease,Diabetes,Home,Medicaid,8,1,0,0
+2240,75.29477685435052,Female,1,5.83288064600773,4,Cardiac Arrhythmia,Depression,Home,Private Insurance,5,1,1,0
+6022,70.98842289408991,Male,1,18.830410879101297,2,Diabetes Complications,None,Home,Medicare,4,0,0,1
+783,70.70296776508945,Female,1,6.9646352367578075,4,Stroke,Hypertension,Hospice,Medicaid,4,0,1,0
+933,43.27979149375634,Male,0,1.0,3,Heart Failure,Anemia,Home,Medicare,6,1,1,1
+6203,95.0,Male,4,1.344072395742125,4,Diabetes Complications,Osteoarthritis,Home,Private Insurance,11,1,0,1
+2413,48.16182790633379,Female,3,1.39298528869193,1,Sepsis,Depression,Home,Medicare,8,1,1,0
+6998,57.0891640754057,Female,1,1.0,2,Sepsis,Diabetes,Hospice,Medicaid,3,0,0,1
+9116,78.66416605759213,Female,3,6.957032585101507,0,Cardiac Arrhythmia,Hypertension,Home,Private Insurance,3,1,1,0
+1157,54.67774482233414,Female,0,9.853032758788911,1,Fracture,Anemia,Home,Other,5,1,1,0
+8108,77.28148956273225,Female,4,1.0,4,Fracture,Chronic Kidney Disease,Skilled Nursing Facility,Medicare,7,0,1,1
+5806,67.05119971098846,Male,1,13.93306269734375,2,Kidney Disease,Coronary Artery Disease,Skilled Nursing Facility,Medicare,8,1,1,1
+4880,79.51739036037806,Female,2,8.133124218091133,3,Stroke,Diabetes,Long-term Care,Medicare,3,1,0,1
+3310,64.99529491082338,Female,1,4.812508966663195,2,Heart Failure,None,Home,Other,9,1,0,1
+8962,62.906869356081444,Female,2,1.9053533454942824,1,Kidney Disease,Diabetes,Home,Private Insurance,7,1,0,0
+1703,74.52082202842655,Female,1,12.00885303486394,0,Pneumonia,Hypertension,Skilled Nursing Facility,Medicare,8,0,0,1
+2493,57.60315766400342,Male,0,10.211823058434566,2,Fracture,None,Long-term Care,Private Insurance,6,1,0,1
+3707,57.131494793494234,Male,0,1.1464262829812484,5,Cardiac Arrhythmia,Chronic Kidney Disease,Skilled Nursing Facility,Private Insurance,7,0,0,1
+8277,95.0,Female,1,3.159830319917552,2,COPD Exacerbation,Hypertension,Long-term Care,Medicare,8,1,0,1
+287,62.72322357446625,Male,2,5.222417948311115,5,Gastrointestinal Bleeding,None,Home,Private Insurance,8,1,1,0
+1609,69.84618909674043,Male,3,6.726023263867579,1,Cardiac Arrhythmia,Anemia,Home,Private Insurance,10,1,1,1
+6632,71.85819595538771,Female,2,2.3429282268314777,1,Heart Failure,Hypertension,Home,Medicare,5,1,0,1
+8279,52.03572107089196,Female,0,4.903263821803817,2,Cardiac Arrhythmia,None,Home,Self-pay,8,0,1,0
+7316,88.08795800262361,Male,2,1.46528691714986,0,Gastrointestinal Bleeding,Anemia,Rehabilitation,Medicare,2,1,0,1
+2253,43.23236464922662,Female,1,3.873195586261123,3,Heart Failure,Hypertension,Home,Medicare,4,0,1,1
+7416,38.551449516447725,Female,2,18.830341732020536,2,Gastrointestinal Bleeding,Diabetes,Home,Private Insurance,4,0,1,1
+8366,70.27493532461088,Male,1,1.5866781220823682,1,Cardiac Arrhythmia,Coronary Artery Disease,Skilled Nursing Facility,Medicare,6,1,0,1
+1892,65.09633404716406,Male,1,4.957892916382155,3,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Private Insurance,2,0,1,0
+5063,59.971338771979596,Female,2,1.0,1,Diabetes Complications,Atrial Fibrillation,Long-term Care,Private Insurance,11,1,0,1
+6121,63.282914423017054,Female,0,4.98313484540007,0,Sepsis,None,Home,Self-pay,8,1,1,1
+564,60.10964701748238,Male,2,8.103128147788091,5,Gastrointestinal Bleeding,Hypertension,Long-term Care,Medicare,10,1,0,0
+292,57.604985980117505,Female,4,1.533913404310833,1,Stroke,Hypertension,Skilled Nursing Facility,Private Insurance,7,0,1,1
+4717,95.0,Male,0,2.2146389571171237,2,Heart Failure,Atrial Fibrillation,Skilled Nursing Facility,Medicaid,6,1,1,1
+7709,54.09838793249236,Female,1,3.029265902857645,1,Gastrointestinal Bleeding,Osteoarthritis,Hospice,Private Insurance,7,1,1,1
+6350,54.185448372951555,Male,2,11.886473727846594,3,COPD Exacerbation,Osteoarthritis,Rehabilitation,Private Insurance,1,1,0,1
+170,53.693957534637654,Male,0,1.1936071205858565,2,Fracture,Chronic Kidney Disease,Home,Medicare,4,0,0,1
+268,43.54787933059051,Female,1,7.580499664531725,1,Heart Failure,Diabetes,Home,Medicare,3,1,1,1
+4639,34.73991802816383,Male,2,9.295530940157546,2,Kidney Disease,None,Home,Medicare,7,1,0,1
+7078,95.0,Female,2,5.0408929365003,3,Heart Failure,Hypertension,Rehabilitation,Private Insurance,9,1,1,1
+3356,62.515528845235515,Male,0,5.641998938055076,2,Stroke,Chronic Kidney Disease,Skilled Nursing Facility,Private Insurance,12,1,0,1
+8280,82.03430878237215,Male,1,10.106528648618578,4,Cardiac Arrhythmia,Depression,Skilled Nursing Facility,Medicaid,7,1,1,1
+316,65.31505762449139,Female,2,5.469813667438085,1,Cardiac Arrhythmia,Osteoarthritis,Skilled Nursing Facility,Private Insurance,6,1,0,1
+6729,49.32745529145393,Female,1,5.300781334298615,0,Sepsis,Atrial Fibrillation,Home,Medicare,3,1,1,1
+9496,46.85847006561412,Female,2,2.9884736304761823,1,Kidney Disease,None,Home,Private Insurance,5,1,1,0
+4068,69.45866410070187,Female,1,4.443268882171642,6,Gastrointestinal Bleeding,None,Skilled Nursing Facility,Medicaid,11,1,1,1
+246,59.98248146238578,Male,1,9.042696357549927,4,Cardiac Arrhythmia,Osteoarthritis,Home,Private Insurance,12,1,0,1
+253,95.0,Female,0,1.6675151629377873,2,Diabetes Complications,Coronary Artery Disease,Home,Medicare,2,1,1,0
+1112,68.26149309769585,Female,2,24.000041943662257,4,Heart Failure,Anemia,Home,Medicare,3,1,0,1
+4802,64.13906952388946,Male,5,7.361211696687601,0,Cardiac Arrhythmia,Hypertension,Skilled Nursing Facility,Private Insurance,7,1,0,1
+1714,77.71132515725633,Female,1,6.415553732005713,2,Sepsis,Osteoarthritis,Home,Medicare,7,0,0,1
+51,69.86125954092192,Female,1,6.960428763324046,1,Cardiac Arrhythmia,Hypertension,Skilled Nursing Facility,Medicare,7,0,1,0
+1836,70.42255287809152,Female,4,30.0,1,Stroke,Depression,Home,Private Insurance,4,1,1,1
+7897,84.95648516568225,Female,0,2.854250696587669,7,Stroke,Chronic Kidney Disease,Rehabilitation,Medicaid,4,0,1,1
+3384,80.40479394979599,Female,1,1.0,0,Cardiac Arrhythmia,None,Skilled Nursing Facility,Medicaid,6,1,1,1
+6411,71.59229072012768,Male,1,4.251982019910875,5,Kidney Disease,Diabetes,Skilled Nursing Facility,Medicare,9,1,0,1
+4314,70.75152547105466,Male,0,1.7382452135396578,1,Sepsis,Hypertension,Rehabilitation,Medicaid,12,1,1,0
+873,44.31021157978209,Male,0,3.5145711258779677,4,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Medicare,7,0,0,1
+1255,83.41503488709938,Male,3,4.405972081833535,2,Heart Failure,Diabetes,Home,Medicaid,7,1,0,1
+8882,59.43113943994409,Female,1,1.9575626044477654,2,Kidney Disease,Asthma,Transfer to Another Hospital,Medicare,7,1,1,0
+5852,57.94694991822033,Male,2,5.0705139917154405,0,Heart Failure,Coronary Artery Disease,Home,Medicaid,5,1,0,1
+5703,65.87555436226843,Female,2,3.6326558613801874,2,COPD Exacerbation,Chronic Kidney Disease,Home,Medicare,5,1,1,0
+8104,36.87661903928701,Male,0,9.967467643271778,1,Gastrointestinal Bleeding,Chronic Kidney Disease,Home,Medicare,5,1,1,1
+2099,41.693618509759034,Male,0,5.502167228447571,4,Sepsis,Depression,Rehabilitation,Private Insurance,5,1,0,1
+5129,67.24396936278183,Male,0,1.0,4,Heart Failure,Hypertension,Home,Private Insurance,5,0,0,0
+249,91.48181360421646,Male,4,3.5651384522721634,2,COPD Exacerbation,None,Home,Private Insurance,5,1,0,1
+6562,85.19149691771386,Female,0,5.869046955110625,1,Sepsis,Diabetes,Skilled Nursing Facility,Private Insurance,7,1,0,1
+1340,67.55624333563232,Female,4,2.0813133506994945,1,Pneumonia,Depression,Rehabilitation,Medicare,2,1,1,1
+7018,52.19100637309916,Female,0,1.3256146729990124,3,Fracture,Atrial Fibrillation,Home,Medicaid,4,1,1,1
+2111,56.838289968287114,Male,1,6.962545999678481,1,Heart Failure,Hypertension,Home,Medicare,9,1,1,1
+1570,57.06420983980558,Male,1,2.6770988591084794,0,COPD Exacerbation,Anemia,Home,Medicare,6,1,0,1
+1727,56.96054832328928,Female,2,6.533684212852212,0,Stroke,Diabetes,Home,Private Insurance,3,0,1,0
+8385,66.85143772555473,Female,4,1.0,2,Heart Failure,Anemia,Home,Private Insurance,6,1,1,1
+6941,58.5652892394137,Female,3,1.0,1,Cardiac Arrhythmia,Depression,Home,Private Insurance,7,1,0,1
+4396,44.63723690237097,Male,3,5.317040496678025,2,Pneumonia,Depression,Rehabilitation,Private Insurance,5,1,1,1
+2421,80.70976559932173,Female,1,3.8050621949462204,0,Diabetes Complications,Diabetes,Skilled Nursing Facility,Private Insurance,8,0,1,1
+3046,34.25088082133783,Female,0,11.735270039632354,2,Diabetes Complications,Chronic Kidney Disease,Home,Medicare,3,1,1,0
+5504,44.269736469613434,Female,1,6.245546187734509,0,Stroke,Hypertension,Skilled Nursing Facility,Private Insurance,8,1,0,1
+3704,52.4461894430558,Female,0,2.0224287280487934,1,Gastrointestinal Bleeding,Hypertension,Home,Medicaid,3,0,0,0
+8192,58.849558826916336,Female,0,5.406600502451681,0,Cardiac Arrhythmia,None,Home,Medicare,3,1,0,1
+5332,61.17579544394616,Female,0,1.4072619190104307,3,Stroke,Chronic Kidney Disease,Home,Medicare,12,1,1,1
+9809,33.9179732585527,Male,3,12.156765954112082,4,Sepsis,Hypertension,Skilled Nursing Facility,Medicaid,2,1,1,1
+448,50.90180320508967,Female,1,4.491379693413211,2,Kidney Disease,Asthma,Rehabilitation,Medicaid,6,1,1,1
+7895,35.96855060429291,Female,4,4.6215120279399216,2,Heart Failure,None,Skilled Nursing Facility,Medicare,3,1,1,1
+8729,71.19721213928933,Female,1,5.640762953920189,5,Kidney Disease,None,Home,Self-pay,5,1,1,0
+7829,67.86686350754589,Male,2,1.5955460263372057,0,Cardiac Arrhythmia,Depression,Home,Private Insurance,4,1,0,0
+1769,66.84807210176729,Female,0,3.7875532189853804,2,Kidney Disease,Diabetes,Home,Medicare,7,1,1,1
+6809,59.3654950892399,Male,2,2.081388308262175,1,Cardiac Arrhythmia,None,Home,Medicare,5,1,1,1
+4705,73.66045287659992,Male,1,1.6133963454763476,3,Diabetes Complications,Diabetes,Rehabilitation,Self-pay,5,0,1,1
+3870,79.94177322366693,Male,2,6.786518310590059,1,Sepsis,Anemia,Home,Medicare,2,1,1,1
+1656,60.56897884791456,Female,1,1.0,3,Heart Failure,Chronic Kidney Disease,Home,Private Insurance,4,1,0,1
+3188,78.40546534083666,Male,2,1.3807816466181457,5,Cardiac Arrhythmia,Hypertension,Rehabilitation,Medicaid,5,1,0,1
+684,72.34061841841877,Male,2,1.9877226732879834,3,Cardiac Arrhythmia,Atrial Fibrillation,Home,Medicare,6,1,1,0
+4171,41.857951726356504,Male,2,15.47295787972404,0,Cardiac Arrhythmia,Diabetes,Home,Medicare,7,1,1,1
+4478,76.3484701236971,Female,2,11.256937227333347,2,COPD Exacerbation,None,Home,Medicaid,13,1,0,1
+462,65.52895327957593,Male,1,4.783704288915913,2,Kidney Disease,Hypertension,Skilled Nursing Facility,Medicare,10,1,1,1
+5765,66.608119430602,Male,2,6.451500233217643,2,Diabetes Complications,Asthma,Home,Medicare,7,1,1,1
+7523,67.6472627549443,Male,0,6.559561490249397,0,COPD Exacerbation,Chronic Kidney Disease,Home,Medicaid,4,0,1,0
+4503,41.2461741531863,Male,2,5.017916796881624,0,Sepsis,Chronic Kidney Disease,Skilled Nursing Facility,Private Insurance,6,1,1,1
+9710,48.873454278248666,Male,0,7.168678628935208,2,Diabetes Complications,Chronic Kidney Disease,Home,Medicare,5,1,1,1
+319,69.86249528732664,Female,2,2.473221592630876,0,Fracture,Anemia,Home,Self-pay,2,0,0,0
+1146,65.23368571372201,Male,1,1.0,2,Gastrointestinal Bleeding,Diabetes,Home,Private Insurance,8,1,1,0
+5095,63.27335459115141,Male,0,9.960056590501557,0,Kidney Disease,Depression,Home,Private Insurance,12,0,0,0
+1394,67.04802996624106,Female,3,7.4293974112154455,0,Cardiac Arrhythmia,Hypertension,Hospice,Other,5,1,1,1
+6624,64.41256826835861,Female,1,4.126401630215641,2,Sepsis,Chronic Kidney Disease,Home,Self-pay,12,1,1,0
+1502,56.732214255072,Male,2,6.185987462035753,2,Diabetes Complications,None,Home,Medicare,11,1,1,0
+6409,58.433940163935134,Female,2,6.488967583828639,2,Heart Failure,Asthma,Skilled Nursing Facility,Private Insurance,1,1,0,1
+377,78.08480955081018,Male,0,5.375828713869726,2,Pneumonia,Atrial Fibrillation,Home,Medicare,5,1,0,0
+411,75.67422317133334,Female,5,13.111590984856573,3,Pneumonia,Hypertension,Home,Private Insurance,5,1,1,1
+1661,84.75672601009798,Male,1,2.8419556191505664,4,Heart Failure,Depression,Home,Medicaid,4,1,0,1
+3152,59.461891993288305,Male,0,10.786844997794356,2,Stroke,Chronic Kidney Disease,Home,Self-pay,2,1,1,1
+1624,54.97783871691509,Male,1,3.231273786697387,3,Cardiac Arrhythmia,Hypertension,Home,Private Insurance,6,1,0,1
+5610,65.56544859685884,Male,1,8.389779599310693,3,Gastrointestinal Bleeding,Diabetes,Hospice,Medicaid,6,1,0,1
+8533,72.20095426856156,Male,2,1.9069928903724154,1,Cardiac Arrhythmia,Anemia,Home,Medicare,8,1,0,0
+5803,58.84222275905405,Female,0,1.5209679815347128,1,Pneumonia,Atrial Fibrillation,Home,Private Insurance,8,1,0,1
+5307,63.06448827305324,Female,4,6.018912694525635,1,Fracture,Chronic Kidney Disease,Home,Medicare,3,0,1,0
+7087,67.0711761262632,Female,6,9.902966536653938,2,COPD Exacerbation,Coronary Artery Disease,Skilled Nursing Facility,Medicaid,4,0,0,0
+8898,69.56738302520218,Female,3,2.53288070838203,4,Stroke,Diabetes,Home,Private Insurance,8,0,0,1
+7489,68.75942348154953,Male,0,1.341295657563775,2,Pneumonia,Hypertension,Skilled Nursing Facility,Medicaid,8,1,1,1
+9616,71.10271452709675,Female,0,13.159211217017624,2,Cardiac Arrhythmia,None,Skilled Nursing Facility,Medicare,5,0,1,0
+9218,69.03579039523561,Male,4,5.753422125282281,2,Heart Failure,Diabetes,Home,Private Insurance,11,1,0,1
+1673,59.12362776434267,Male,2,7.03056137764427,5,Stroke,None,Home,Medicaid,6,0,1,0
+2359,38.3564715065252,Male,2,10.842164520735613,0,Sepsis,Chronic Kidney Disease,Home,Private Insurance,5,0,1,1
+8468,86.02250519828237,Male,1,4.804567218815427,3,COPD Exacerbation,Hypertension,Long-term Care,Medicare,4,1,0,0
+275,50.27737023428074,Male,1,2.0234141022359995,2,Stroke,None,Skilled Nursing Facility,Medicaid,8,0,1,1
+2474,44.284330952693374,Female,1,6.890193407367978,1,Gastrointestinal Bleeding,None,Long-term Care,Private Insurance,5,1,1,1
+5490,59.23314681534362,Male,1,3.7617781758359943,1,COPD Exacerbation,Diabetes,Home,Medicare,2,1,0,1
+4772,50.37790136115737,Female,0,7.330579328498564,1,Sepsis,Hypertension,Rehabilitation,Private Insurance,6,1,0,1
+2108,74.57587888412574,Female,1,3.6836540348251408,2,Stroke,Atrial Fibrillation,Skilled Nursing Facility,Medicaid,5,1,1,1
+7501,90.88540689222155,Male,3,2.5867603218141175,0,Gastrointestinal Bleeding,Atrial Fibrillation,Home,Private Insurance,9,1,0,1
+4415,68.00689447120594,Male,3,1.0,1,Cardiac Arrhythmia,Chronic Kidney Disease,Skilled Nursing Facility,Private Insurance,8,0,1,1
+8139,40.74242164931683,Female,2,9.393461024965237,1,Sepsis,Anemia,Home,Medicare,5,1,0,0
+8661,95.0,Female,3,1.0,1,Stroke,Chronic Kidney Disease,Home,Private Insurance,7,0,1,1
+8240,50.526600497204235,Female,0,1.2193550589422553,4,Kidney Disease,Diabetes,Skilled Nursing Facility,Medicaid,3,1,0,1
+2418,70.10883824600745,Male,0,2.7345933577475727,4,Diabetes Complications,Chronic Kidney Disease,Home,Private Insurance,7,0,1,1
+8772,88.52778478208832,Male,0,4.103217716798021,2,COPD Exacerbation,Anemia,Home,Private Insurance,5,0,0,1
+2237,65.21409601754651,Female,1,9.599397528016786,3,Cardiac Arrhythmia,None,Home,Medicare,5,1,1,1
+3768,84.55261897902139,Female,0,1.0,4,Heart Failure,Atrial Fibrillation,Long-term Care,Private Insurance,7,1,1,1
+9792,70.02975884595962,Female,0,3.1933905057515344,0,Cardiac Arrhythmia,Hypertension,Home,Private Insurance,5,1,0,1
+9990,53.437795540788656,Male,2,1.0,2,Cardiac Arrhythmia,Chronic Kidney Disease,Home,Private Insurance,4,1,1,0
+9966,72.51693914096865,Female,1,15.986739216801663,1,Fracture,Diabetes,Home,Private Insurance,6,0,1,1
+7324,68.67435639758006,Female,5,9.886484345469183,4,Gastrointestinal Bleeding,Chronic Kidney Disease,Home,Private Insurance,8,1,0,1
+1384,55.914276154949924,Male,1,1.0,1,Diabetes Complications,Anemia,Home,Medicare,5,1,0,0
+3102,77.83333488531068,Male,1,6.042910590766749,3,Heart Failure,Atrial Fibrillation,Home,Medicare,6,0,0,1
+3922,68.36352116802938,Male,3,10.935237904976242,5,Gastrointestinal Bleeding,Diabetes,Rehabilitation,Private Insurance,10,1,1,1
+6686,67.14959457500007,Male,4,6.599790688325604,1,Kidney Disease,Diabetes,Home,Medicare,9,1,0,1
+3195,41.974396287014606,Female,4,13.836136360959141,3,COPD Exacerbation,Atrial Fibrillation,Skilled Nursing Facility,Medicaid,3,1,1,1
+1942,59.125271488673135,Female,1,4.4727395214811185,3,COPD Exacerbation,Coronary Artery Disease,Rehabilitation,Private Insurance,3,0,0,1
+7714,69.99845802485032,Male,2,6.0551061459977715,2,Diabetes Complications,Hypertension,Home,Medicare,4,1,0,0

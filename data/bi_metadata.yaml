@@ -1,0 +1,35 @@
+description: Patient readmission data optimized for BI tools
+features:
+- patient_id
+- age
+- gender
+- num_prior_admissions
+- avg_length_of_stay
+- num_comorbidities
+- primary_dx
+- secondary_dx
+- discharge_disposition
+- payer_type
+- med_count
+- lab_abnormal_flag
+- has_primary_care_followup
+- readmitted_30d
+- age_group
+- length_of_stay_group
+- risk_score
+key_metrics:
+- Overall readmission rate
+- Readmission rate by demographic groups
+- Average length of stay
+- Risk score distribution
+- Feature importance ranking
+suggested_visualizations:
+- Readmission rate by age group (bar chart)
+- Readmission rate by length of stay (bar chart)
+- Risk score distribution (histogram)
+- Readmission rate by insurance type (pie chart)
+- Correlation heatmap of numerical features
+- Readmission rate by discharge disposition (bar chart)
+- Risk score vs actual readmission (scatter plot)
+- Monthly readmission trends (line chart)
+total_records: 10000

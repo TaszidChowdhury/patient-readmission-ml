@@ -1,0 +1,52 @@
+binary_features:
+- lab_abnormal_flag
+- has_primary_care_followup
+- readmitted_30d
+categorical_features:
+- gender
+- primary_dx
+- secondary_dx
+- discharge_disposition
+- payer_type
+features:
+- patient_id
+- age
+- gender
+- num_prior_admissions
+- avg_length_of_stay
+- num_comorbidities
+- primary_dx
+- secondary_dx
+- discharge_disposition
+- payer_type
+- med_count
+- lab_abnormal_flag
+- has_primary_care_followup
+- readmitted_30d
+numerical_features:
+- age
+- num_prior_admissions
+- avg_length_of_stay
+- num_comorbidities
+- med_count
+- lab_abnormal_flag
+- has_primary_care_followup
+readmission_rate: !!python/object/apply:numpy._core.multiarray.scalar
+- !!python/object/apply:numpy.dtype
+  args:
+  - f8
+  - false
+  - true
+  state: !!python/tuple
+  - 3
+  - <
+  - null
+  - null
+  - null
+  - -1
+  - -1
+  - 0
+- !!binary |
+  dZMYBFYO5z8=
+target_variable: readmitted_30d
+total_records: 10000

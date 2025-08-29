@@ -1,0 +1,3 @@
+[console_scripts]
+dashboard = src.cli:serve_dashboard
+train = src.cli:train
